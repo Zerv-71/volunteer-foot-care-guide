@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .font { font-family: 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', sans-serif; }
+      .title { font-size: 36px; font-weight: 800; fill: #2C3A35; }
+      .subtitle { font-size: 21px; font-weight: 500; fill: #4B5E57; }
+      .card-title { font-size: 28px; font-weight: 800; fill: #1F5E4B; }
+      .card-desc { font-size: 20px; font-weight: 500; fill: #2C3A35; }
+      .badge { font-size: 19px; font-weight: 800; fill: #FFFFFF; }
+      .warn { font-size: 18px; font-weight: 800; fill: #C81E1E; }
+      .tip { font-size: 18px; font-weight: 700; fill: #1F5E4B; }
+      .skin { fill: #F2C6A0; stroke: #2C3A35; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+      .shirt { fill: #D7E8DF; stroke: #2C3A35; stroke-width: 3.5; stroke-linejoin: round; }
+      .pants { fill: #33413C; stroke: #2C3A35; stroke-width: 3.5; stroke-linejoin: round; }
+      .hair { fill: #2C3A35; }
+    </style>
+    <marker id="arrowBi" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1F5E4B" />
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#C81E1E" />
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FAFAF7" />
+  <text x="800" y="64" text-anchor="middle" class="font title">滾筒與足底滾壓放鬆（安全減壓姿勢，避開骨突與膕窩）</text>
+  <text x="800" y="102" text-anchor="middle" class="font subtitle">力道停在「微痠可深呼吸」即可（4–6/10 分）｜每個部位累計 90–120 秒</text>
+
+  <!-- LEFT CARD: Foam Roller -->
+  <rect x="52" y="130" width="724" height="718" rx="28" fill="#FFFFFF" stroke="#D7E4DD" stroke-width="3" />
+  <rect x="82" y="156" width="128" height="40" rx="20" fill="#1F5E4B" />
+  <text x="146" y="183" text-anchor="middle" class="font badge">小腿滾筒</text>
+  <text x="226" y="185" class="font card-title">坐姿減壓法（臀部貼地不懸空）</text>
+
+  <!-- Left Stage -->
+  <rect x="82" y="216" width="664" height="390" rx="20" fill="#F4F8F6" />
+  <!-- Yoga Mat -->
+  <rect x="118" y="544" width="590" height="22" rx="11" fill="#1F5E4B" stroke="#2C3A35" stroke-width="3" />
+  <!-- Supporting Arms behind -->
+  <path d="M 228 386 L 178 468 L 156 540" fill="none" stroke="#2C3A35" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 228 386 L 178 468 L 156 540" fill="none" stroke="#F2C6A0" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="164" cy="542" rx="16" ry="7" class="skin" />
+  <!-- Support Bent Leg -->
+  <path d="M 278 514 L 352 444 L 398 538 L 368 542 L 342 480 L 298 542 Z" class="pants" />
+  <path d="M 370 538 L 418 538 L 424 544 L 368 544 Z" class="skin" />
+  <!-- Extended Leg on Foam Roller -->
+  <!-- Buttocks firmly resting on mat y=544! -->
+  <path d="M 218 492 L 306 492 L 394 504 L 468 506 L 468 530 L 380 536 L 266 544 L 222 544 Z" class="pants" />
+  <!-- Calf muscle (bare lower leg from x=468 to ankle x=578) -->
+  <path d="M 468 504 Q 510 510, 540 508 L 578 512 L 580 526 L 540 532 Q 505 538, 468 528 Z" class="skin" />
+  <!-- Barefoot -->
+  <path d="M 576 510 L 606 488 Q 618 486, 616 498 L 600 532 Q 584 540, 574 528 Z" class="skin" />
+  <!-- Foam Roller cleanly under MID-CALF (x=518) -->
+  <circle cx="518" cy="526" r="24" fill="#2A7B64" stroke="#2C3A35" stroke-width="3.5" />
+  <circle cx="518" cy="526" r="10" fill="#E6F0EC" stroke="#2C3A35" stroke-width="2.5" />
+  <!-- Bidirectional arrow under roller -->
+  <line x1="472" y1="534" x2="564" y2="534" stroke="#1F5E4B" stroke-width="3.5" marker-start="url(#arrowBi)" marker-end="url(#arrowBi)" />
+  <!-- Torso & Head -->
+  <path d="M 222 368 L 284 374 L 286 498 L 216 496 Z" class="shirt" />
+  <rect x="242" y="344" width="20" height="28" rx="8" class="skin" />
+  <circle cx="256" cy="318" r="29" class="skin" />
+  <path d="M 227 320 A 29 29 0 0 1 285 310 Q 256 300 227 320 Z" class="hair" />
+  <circle cx="271" cy="316" r="2.8" fill="#2C3A35" />
+  <path d="M 270 330 Q 277 332 281 329" fill="none" stroke="#2C3A35" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Key Callouts in Left Stage -->
+  <rect x="114" y="236" width="236" height="44" rx="12" fill="#E6F0EC" stroke="#1F5E4B" stroke-width="2" />
+  <text x="232" y="265" text-anchor="middle" class="font tip">✓ 臀部貼地可減少體重壓迫</text>
+
+  <!-- Popliteal Red Flag Callout -->
+  <circle cx="430" cy="526" r="13" fill="#FEE2E2" stroke="#C81E1E" stroke-width="3" />
+  <line x1="423" y1="519" x2="437" y2="533" stroke="#C81E1E" stroke-width="3" />
+  <line x1="437" y1="519" x2="423" y2="533" stroke="#C81E1E" stroke-width="3" />
+  <rect x="330" y="366" width="206" height="44" rx="12" fill="#FEE2E2" stroke="#C81E1E" stroke-width="2" />
+  <text x="433" y="395" text-anchor="middle" class="font warn">✕ 遠離膝窩後凹禁區</text>
+  <line x1="430" y1="410" x2="430" y2="508" stroke="#C81E1E" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arrowRed)" />
+
+  <rect x="466" y="236" width="256" height="44" rx="12" fill="#1F5E4B" />
+  <text x="594" y="265" text-anchor="middle" class="font badge" font-size="18">滾筒置於小腿肚中段</text>
+  <line x1="560" y1="280" x2="524" y2="496" stroke="#1F5E4B" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arrowBi)" />
+
+  <!-- Left Card Bottom Instructions & 3 Angles -->
+  <rect x="82" y="624" width="664" height="106" rx="18" fill="#E6F0EC" />
+  <text x="108" y="658" class="font card-desc" font-weight="800">三角度掃描（各慢滾 30 秒）：</text>
+  <!-- 3 Toe Angle Mini Icons -->
+  <g transform="translate(110, 672)">
+    <rect x="0" y="0" width="186" height="42" rx="10" fill="#FFFFFF" />
+    <text x="93" y="28" text-anchor="middle" class="font tip">① 腳尖朝正上方</text>
+  </g>
+  <g transform="translate(316, 672)">
+    <rect x="0" y="0" width="194" height="42" rx="10" fill="#FFFFFF" />
+    <text x="97" y="28" text-anchor="middle" class="font tip">② 腳尖內轉 45°</text>
+  </g>
+  <g transform="translate(530, 672)">
+    <rect x="0" y="0" width="194" height="42" rx="10" fill="#FFFFFF" />
+    <text x="97" y="28" text-anchor="middle" class="font tip">③ 腳尖外轉 45°</text>
+  </g>
+  <text x="414" y="766" text-anchor="middle" class="font card-desc" font-weight="700">滾到痠點時停住，搭配「慢速勾放腳尖 5–8 次」</text>
+  <text x="414" y="802" text-anchor="middle" class="font subtitle">力道不夠再微撐起臀部，切勿一開始就雙腳疊壓</text>
+
+  <!-- RIGHT CARD: Seated Plantar Ball / Frozen Bottle -->
+  <rect x="824" y="130" width="724" height="718" rx="28" fill="#FFFFFF" stroke="#D7E4DD" stroke-width="3" />
+  <rect x="854" y="156" width="128" height="40" rx="20" fill="#1F5E4B" />
+  <text x="918" y="183" text-anchor="middle" class="font badge">足底滾壓</text>
+  <text x="998" y="185" class="font card-title">坐姿椅上操作（精準控力）</text>
+
+  <!-- Right Stage -->
+  <rect x="854" y="216" width="664" height="390" rx="20" fill="#F4F8F6" />
+  <line x1="884" y1="564" x2="1488" y2="564" stroke="#2C3A35" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Sturdy Chair (shifted down/right slightly to clear top badge) -->
+  <rect x="972" y="370" width="22" height="106" rx="6" fill="#C48233" stroke="#2C3A35" stroke-width="3" />
+  <rect x="972" y="462" width="144" height="18" rx="6" fill="#C48233" stroke="#2C3A35" stroke-width="3" />
+  <rect x="982" y="480" width="16" height="84" fill="#A86B24" stroke="#2C3A35" stroke-width="3" />
+  <rect x="1090" y="480" width="16" height="84" fill="#A86B24" stroke="#2C3A35" stroke-width="3" />
+
+  <!-- Seated Volunteer (lowered 24px so head clears top pill) -->
+  <!-- Supporting Left Leg flat on floor -->
+  <path d="M 1038 434 L 1126 430 L 1146 540 L 1114 544 L 1098 464 L 1020 462 Z" class="pants" />
+  <path d="M 1114 542 L 1144 542 L 1168 556 L 1168 564 L 1112 564 Z" class="skin" />
+  <!-- Active Right Leg extending slightly forward over ball/bottle -->
+  <path d="M 1026 430 L 1146 432 L 1222 496 L 1196 512 L 1134 458 L 1022 458 Z" class="pants" />
+  <path d="M 1196 508 L 1220 494 L 1254 532 L 1230 546 Z" class="skin" />
+  <!-- Barefoot Arch resting ON TOP of Frozen Bottle / Ball -->
+  <path d="M 1226 538 Q 1244 522, 1272 528 L 1306 534 Q 1316 538, 1310 548 L 1276 550 Q 1244 558, 1226 550 Z" class="skin" />
+  <!-- Chilled Bottle / Ball under MIDDLE ARCH (x=1266) -->
+  <circle cx="1268" cy="552" r="14" fill="#7CC4E8" stroke="#1F5E4B" stroke-width="3" />
+  <circle cx="1268" cy="552" r="5" fill="#E0F2FE" />
+  <!-- Horizontal bidirectional arrow -->
+  <line x1="1224" y1="580" x2="1312" y2="580" stroke="#1F5E4B" stroke-width="3.5" marker-start="url(#arrowBi)" marker-end="url(#arrowBi)" />
+  <!-- Torso & Arm -->
+  <path d="M 1004 358 L 1068 358 L 1072 444 L 1002 444 Z" class="shirt" />
+  <path d="M 1036 370 L 1068 412 L 1106 434" fill="none" stroke="#2C3A35" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1036 370 L 1068 412 L 1106 434" fill="none" stroke="#F2C6A0" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="1110" cy="436" r="10" class="skin" />
+  <!-- Head (now centered at y=312, completely clear of top badge y=230..274!) -->
+  <rect x="1024" y="334" width="20" height="26" rx="8" class="skin" />
+  <circle cx="1038" cy="310" r="27" class="skin" />
+  <path d="M 1011 312 A 27 27 0 0 1 1065 304 Q 1038 294 1011 312 Z" class="hair" />
+  <circle cx="1053" cy="308" r="2.8" fill="#2C3A35" />
+  <path d="M 1051 321 Q 1058 323 1062 320" fill="none" stroke="#2C3A35" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Zoomed Foot Arch Callout Box on top right -->
+  <rect x="1186" y="236" width="308" height="214" rx="18" fill="#FFFFFF" stroke="#1F5E4B" stroke-width="2.5" />
+  <text x="1340" y="268" text-anchor="middle" class="font tip" font-size="19">放大檢視：只滾「足弓中段」</text>
+  <!-- Zoomed Foot Profile -->
+  <line x1="1210" y1="418" x2="1470" y2="418" stroke="#2C3A35" stroke-width="3" />
+  <path d="M 1236 334 L 1272 334 L 1280 374 C 1304 388, 1344 374, 1384 384 L 1436 392 C 1446 396, 1442 410, 1426 410 L 1372 404 C 1342 396, 1316 394, 1288 408 C 1266 416, 1234 412, 1232 392 Z" class="skin" />
+  <!-- Chilled bottle / ball right under middle arch -->
+  <circle cx="1342" cy="404" r="14" fill="#7CC4E8" stroke="#1F5E4B" stroke-width="3" />
+  <!-- Red X at heel bone -->
+  <circle cx="1260" cy="402" r="11" fill="#FEE2E2" stroke="#C81E1E" stroke-width="2.5" />
+  <line x1="1254" y1="396" x2="1266" y2="408" stroke="#C81E1E" stroke-width="2.5" />
+  <line x1="1266" y1="396" x2="1254" y2="408" stroke="#C81E1E" stroke-width="2.5" />
+  <text x="1252" y="316" text-anchor="middle" class="font warn" font-size="16">避開腳跟骨</text>
+  <text x="1424" y="352" text-anchor="middle" class="font warn" font-size="16">避開前足骨突</text>
+
+  <rect x="876" y="230" width="286" height="42" rx="12" fill="#E6F0EC" stroke="#1F5E4B" stroke-width="2" />
+  <text x="1019" y="258" text-anchor="middle" class="font tip">✓ 坐椅子操作，勿站著硬踩</text>
+
+  <!-- Right Card Bottom Instructions -->
+  <rect x="854" y="624" width="664" height="106" rx="18" fill="#E6F0EC" />
+  <text x="1186" y="662" text-anchor="middle" class="font card-desc" font-weight="800">工具選擇：冷凍礦泉水瓶（發熱腫痛首選）或軟網球</text>
+  <text x="1186" y="702" text-anchor="middle" class="font tip">沿足弓「內側、中央、外側」三條線前後慢滾 60–90 秒</text>
+  <text x="1186" y="766" text-anchor="middle" class="font card-desc" font-weight="700">遇痠緊點輕壓停留 15 秒，配合緩慢「腳趾張開再微蜷」</text>
+  <text x="1186" y="802" text-anchor="middle" class="font warn">⚠️ 切勿拿高爾夫球或筋膜槍猛打腳跟正骨突！</text>
+</svg>

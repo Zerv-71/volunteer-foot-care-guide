@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .font { font-family: 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', sans-serif; }
+      .title { font-size: 36px; font-weight: 800; fill: #2C3A35; }
+      .subtitle { font-size: 21px; font-weight: 500; fill: #4B5E57; }
+      .good-title { font-size: 27px; font-weight: 800; fill: #1F5E4B; }
+      .bad-title { font-size: 27px; font-weight: 800; fill: #C81E1E; }
+      .label-title { font-size: 21px; font-weight: 800; fill: #1F5E4B; }
+      .label-desc { font-size: 18px; font-weight: 500; fill: #2C3A35; }
+      .bad-item-title { font-size: 22px; font-weight: 800; fill: #C81E1E; }
+      .bad-item-desc { font-size: 18px; font-weight: 500; fill: #2C3A35; }
+      .badge { font-size: 19px; font-weight: 800; fill: #FFFFFF; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FAFAF7" />
+  <text x="800" y="64" text-anchor="middle" class="font title">義工長走鞋款挑選結構解剖圖（硬地步行＋爬樓梯專用）</text>
+  <text x="800" y="102" text-anchor="middle" class="font subtitle">依 2026 年久站／長走鞋具系統性回顧（PMID: 41907659）與生物力學實測（PMID: 40509892）整理</text>
+
+  <!-- LEFT PANEL: Recommended Shoe Anatomy -->
+  <rect x="52" y="130" width="930" height="718" rx="28" fill="#FFFFFF" stroke="#1F5E4B" stroke-width="3.5" />
+  <rect x="82" y="156" width="168" height="42" rx="21" fill="#1F5E4B" />
+  <text x="166" y="184" text-anchor="middle" class="font badge">✓ 推薦長走鞋結構</text>
+  <text x="270" y="185" class="font good-title">兼顧「吸震緩衝」與「足弓穩定支撐」</text>
+
+  <!-- Shoe Anatomy Illustration Area -->
+  <rect x="82" y="218" width="870" height="408" rx="22" fill="#F4F8F6" />
+
+  <!-- Ground line -->
+  <line x1="170" y1="548" x2="860" y2="548" stroke="#2C3A35" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Moisture-wicking sock peeking out top -->
+  <path d="M 304 286 L 408 294 L 414 358 L 300 358 Z" fill="#E6F0EC" stroke="#1F5E4B" stroke-width="3.5" />
+  <line x1="304" y1="306" x2="408" y2="314" stroke="#D97706" stroke-width="5" />
+
+  <!-- Shoe Upper -->
+  <path d="M 284 352 C 276 392, 266 444, 274 484 L 774 494 C 794 492, 804 470, 782 454 C 722 414, 622 396, 540 364 C 482 342, 434 328, 412 340 C 378 368, 326 368, 284 352 Z" fill="#2A7B64" stroke="#2C3A35" stroke-width="4" stroke-linejoin="round" />
+  <!-- Heel Counter reinforcement -->
+  <path d="M 280 374 C 274 416, 270 456, 276 484 L 352 486 C 344 438, 326 402, 280 374 Z" fill="#1F5E4B" stroke="#2C3A35" stroke-width="3" />
+  <!-- Laces detail -->
+  <line x1="454" y1="352" x2="480" y2="338" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+  <line x1="484" y1="364" x2="510" y2="350" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+  <line x1="514" y1="376" x2="540" y2="362" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Arch Support / Insole Highlight inside midsole -->
+  <path d="M 358 476 Q 486 448, 608 480 L 608 496 Q 486 468, 358 494 Z" fill="#D97706" stroke="#2C3A35" stroke-width="2.5" />
+
+  <!-- Cushioned Midsole (with visible heel-to-toe drop) -->
+  <path d="M 268 484 L 784 492 C 800 494, 804 516, 786 524 L 610 532 Q 486 528, 360 536 L 274 536 C 258 534, 256 502, 268 484 Z" fill="#FFFFFF" stroke="#2C3A35" stroke-width="4" stroke-linejoin="round" />
+  <!-- Outsole rubber -->
+  <path d="M 272 536 L 786 524 L 786 544 L 272 544 Z" fill="#2C3A35" />
+
+  <!-- Heel-to-toe drop indicator -->
+  <line x1="230" y1="486" x2="230" y2="544" stroke="#D97706" stroke-width="4" />
+  <line x1="220" y1="486" x2="240" y2="486" stroke="#D97706" stroke-width="4" />
+  <line x1="220" y1="544" x2="240" y2="544" stroke="#D97706" stroke-width="4" />
+
+  <!-- Callout 1: Sock & Heel -->
+  <rect x="104" y="236" width="234" height="72" rx="14" fill="#FFFFFF" stroke="#1F5E4B" stroke-width="2.5" />
+  <text x="122" y="266" class="font label-title">④ 排汗合成纖維襪</text>
+  <text x="122" y="294" class="font label-desc">避開純棉襪濕悶起水泡</text>
+  <line x1="338" y1="274" x2="368" y2="296" stroke="#1F5E4B" stroke-width="3" />
+
+  <!-- Callout 2: Heel-to-toe drop -->
+  <rect x="96" y="374" width="166" height="74" rx="14" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5" />
+  <text x="179" y="405" text-anchor="middle" class="font label-title" fill="#B45309">③ 跟趾高差</text>
+  <text x="179" y="432" text-anchor="middle" class="font label-desc" font-size="16">微墊高減小腿張力</text>
+  <line x1="210" y1="448" x2="230" y2="486" stroke="#D97706" stroke-width="3" />
+
+  <!-- Callout 3: Wide toe box -->
+  <rect x="640" y="256" width="286" height="78" rx="14" fill="#FFFFFF" stroke="#1F5E4B" stroke-width="2.5" />
+  <text x="658" y="288" class="font label-title">④ 寬敞不擠腳趾鞋頭</text>
+  <text x="658" y="318" class="font label-desc">預留半指空間防磨甲與水泡</text>
+  <line x1="752" y1="334" x2="732" y2="432" stroke="#1F5E4B" stroke-width="3" />
+
+  <!-- Callout 4: Arch support & Midsole -->
+  <rect x="120" y="560" width="380" height="54" rx="14" fill="#E6F0EC" stroke="#1F5E4B" stroke-width="2" />
+  <text x="310" y="595" text-anchor="middle" class="font label-title">① 緩震中底吸收硬地反作用力</text>
+  <line x1="310" y1="560" x2="336" y2="526" stroke="#1F5E4B" stroke-width="3" />
+
+  <rect x="530" y="560" width="396" height="54" rx="14" fill="#FEF3C7" stroke="#D97706" stroke-width="2" />
+  <text x="728" y="595" text-anchor="middle" class="font label-title" fill="#B45309">② 穩定足弓支撐防足肌軟塌疲勞</text>
+  <line x1="650" y1="560" x2="510" y2="486" stroke="#D97706" stroke-width="3" />
+
+  <!-- Bottom Notes inside Left Card -->
+  <rect x="82" y="644" width="870" height="176" rx="18" fill="#E6F0EC" />
+  <text x="114" y="684" class="font label-title" font-size="22">為什麼要「吸震軟底＋足弓支撐」缺一不可？</text>
+  <text x="114" y="722" class="font label-desc">• 長距離行走選具緩衝性的中底，可降低約 15% 足跟峰值衝擊壓力（PMID: 40509892）。</text>
+  <text x="114" y="756" class="font label-desc">• 但若鞋底「過度軟塌無支撐」，足弓每一步都要靠腳底肌肉死撐，反而更快痠痛（PMID: 41907659）。</text>
+  <text x="114" y="790" class="font label-desc">• 鞋子折彎點應在「前腳掌趾關節處」，不能整雙對折扭成麻花狀！</text>
+
+  <!-- RIGHT PANEL: 3 Footwear Pitfalls -->
+  <rect x="1008" y="130" width="540" height="718" rx="28" fill="#FFFFFF" stroke="#C81E1E" stroke-width="3" />
+  <rect x="1034" y="156" width="162" height="42" rx="21" fill="#C81E1E" />
+  <text x="1115" y="184" text-anchor="middle" class="font badge">✕ 長走傷腳地雷</text>
+  <text x="1210" y="184" class="font bad-title" font-size="24">這 3 種鞋千萬別穿去發傳單</text>
+
+  <!-- Pitfall 1: Worn-out shoe -->
+  <rect x="1038" y="222" width="480" height="186" rx="20" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="2" />
+  <!-- Simple worn heel icon -->
+  <g transform="translate(1060, 266)">
+    <rect x="0" y="0" width="110" height="96" rx="16" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="2" />
+    <path d="M 18 46 L 88 50 L 94 74 L 28 74 L 16 62 Z" fill="#9CA3AF" stroke="#2C3A35" stroke-width="2.5" />
+    <!-- Worn bevel at heel -->
+    <polygon points="16,62 34,74 16,74" fill="#C81E1E" />
+    <circle cx="90" cy="18" r="14" fill="#C81E1E" />
+    <line x1="84" y1="12" x2="96" y2="24" stroke="#FFFFFF" stroke-width="3" />
+    <line x1="96" y1="12" x2="84" y2="24" stroke="#FFFFFF" stroke-width="3" />
+  </g>
+  <text x="1194" y="268" class="font bad-item-title">1. 鞋底磨平歪斜的舊鞋</text>
+  <text x="1194" y="304" class="font bad-item-desc">鞋跟外側已磨斜或中底彈力疲乏，</text>
+  <text x="1194" y="334" class="font bad-item-desc">吸震力歸零，走路會把壓力直接</text>
+  <text x="1194" y="364" class="font bad-item-desc">硬灌進足底筋膜與膝蓋。</text>
+
+  <!-- Pitfall 2: Thin flat shoes / flip-flops -->
+  <rect x="1038" y="428" width="480" height="186" rx="20" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="2" />
+  <g transform="translate(1060, 472)">
+    <rect x="0" y="0" width="110" height="96" rx="16" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="2" />
+    <!-- Flat flip-flop / canvas sole -->
+    <rect x="16" y="64" width="78" height="10" rx="3" fill="#6B7280" stroke="#2C3A35" stroke-width="2.5" />
+    <path d="M 46 64 L 68 42 L 76 64" fill="none" stroke="#2C3A35" stroke-width="4" />
+    <circle cx="90" cy="18" r="14" fill="#C81E1E" />
+    <line x1="84" y1="12" x2="96" y2="24" stroke="#FFFFFF" stroke-width="3" />
+    <line x1="96" y1="12" x2="84" y2="24" stroke="#FFFFFF" stroke-width="3" />
+  </g>
+  <text x="1194" y="474" class="font bad-item-title">2. 超薄平底鞋／夾腳拖</text>
+  <text x="1194" y="510" class="font bad-item-desc">零足弓支撐、零跟趾高差，</text>
+  <text x="1194" y="540" class="font bad-item-desc">腳趾還得不斷用力抓緊鞋面，</text>
+  <text x="1194" y="570" class="font bad-item-desc">極易誘發小腿抽筋與足底發炎。</text>
+
+  <!-- Pitfall 3: Overly squishy unsupported foam -->
+  <rect x="1038" y="634" width="480" height="186" rx="20" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="2" />
+  <g transform="translate(1060, 678)">
+    <rect x="0" y="0" width="110" height="96" rx="16" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="2" />
+    <!-- Squished soft sole bending -->
+    <path d="M 16 62 Q 55 84, 94 62 L 94 74 Q 55 92, 16 74 Z" fill="#F59E0B" stroke="#2C3A35" stroke-width="2.5" />
+    <circle cx="90" cy="18" r="14" fill="#C81E1E" />
+    <line x1="84" y1="12" x2="96" y2="24" stroke="#FFFFFF" stroke-width="3" />
+    <line x1="96" y1="12" x2="84" y2="24" stroke="#FFFFFF" stroke-width="3" />
+  </g>
+  <text x="1194" y="680" class="font bad-item-title">3. 過軟無支撐「踩屎感」鞋</text>
+  <text x="1194" y="716" class="font bad-item-desc">剛穿很軟但走久鞋底軟塌不穩，</text>
+  <text x="1194" y="746" class="font bad-item-desc">踝關節與足底小肌群必須反覆微調</text>
+  <text x="1194" y="776" class="font bad-item-desc">平衡，反而加速足肌疲勞與痠痛。</text>
+</svg>

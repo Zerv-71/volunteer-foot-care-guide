@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .font { font-family: 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', sans-serif; }
+      .title { font-size: 36px; font-weight: 800; fill: #2C3A35; }
+      .subtitle { font-size: 21px; font-weight: 500; fill: #4B5E57; }
+      .card-title { font-size: 27px; font-weight: 800; fill: #1F5E4B; }
+      .card-desc { font-size: 20px; font-weight: 500; fill: #2C3A35; }
+      .badge-text { font-size: 20px; font-weight: 800; fill: #FFFFFF; }
+      .note-text { font-size: 18px; font-weight: 700; fill: #1F5E4B; }
+      .skin { fill: #F2C6A0; stroke: #2C3A35; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+      .shirt { fill: #D7E8DF; stroke: #2C3A35; stroke-width: 3.5; stroke-linejoin: round; }
+      .pants { fill: #33413C; stroke: #2C3A35; stroke-width: 3.5; stroke-linejoin: round; }
+      .shoe { fill: #1F5E4B; stroke: #2C3A35; stroke-width: 3.5; stroke-linejoin: round; }
+      .sole { fill: #FFFFFF; stroke: #2C3A35; stroke-width: 3; stroke-linejoin: round; }
+      .hair { fill: #2C3A35; }
+      .wall { fill: #E5E8E6; stroke: #B8C2BD; stroke-width: 2.5; }
+    </style>
+    <marker id="arrowGreen" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1F5E4B" />
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#D97706" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="900" fill="#FAFAF7" />
+
+  <!-- Header -->
+  <text x="800" y="64" text-anchor="middle" class="font title">出發前 3 分鐘動態暖身（不拉靜態死筋，先喚醒關節與小腿）</text>
+  <text x="800" y="102" text-anchor="middle" class="font subtitle">順序：活動腳踝關節 → 喚醒小腿幫浦 → 後腳跟完全貼地伸展小腿</text>
+
+  <!-- Panel 1 -->
+  <rect x="52" y="130" width="470" height="718" rx="28" fill="#FFFFFF" stroke="#D7E4DD" stroke-width="3" />
+  <rect x="76" y="156" width="110" height="40" rx="20" fill="#1F5E4B" />
+  <text x="131" y="183" text-anchor="middle" class="font badge-text">步驟 1</text>
+  <text x="202" y="184" class="font card-title">扶牆腳踝繞環</text>
+
+  <!-- Panel 1 Stage -->
+  <rect x="82" y="216" width="410" height="475" rx="20" fill="#F4F8F6" />
+  <rect x="108" y="246" width="32" height="394" rx="4" class="wall" />
+  <line x1="95" y1="640" x2="465" y2="640" stroke="#2C3A35" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Volunteer 1 (Front View) -->
+  <!-- Right Arm touching wall -->
+  <path d="M 244 342 L 194 374 L 146 346" fill="none" stroke="#2C3A35" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 244 342 L 194 374 L 146 346" fill="none" stroke="#F2C6A0" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="144" cy="340" r="10" class="skin" />
+  <!-- Left Arm down -->
+  <path d="M 326 342 L 352 418 L 356 462" fill="none" stroke="#2C3A35" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 326 342 L 352 418 L 356 462" fill="none" stroke="#F2C6A0" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="357" cy="468" r="10" class="skin" />
+  <!-- Pants & Legs -->
+  <path d="M 250 462 L 244 548 L 248 616 L 274 616 L 278 548 L 284 486 L 298 486 L 312 544 L 326 592 L 352 586 L 336 534 L 322 462 Z" class="pants" />
+  <!-- Standing foot (right leg) flat on floor -->
+  <path d="M 243 616 L 275 616 L 282 634 L 238 634 Z" class="shoe" />
+  <rect x="236" y="631" width="48" height="9" rx="4" class="sole" />
+  <!-- Lifted foot (left leg) slightly off floor -->
+  <path d="M 325 590 L 354 584 L 368 602 L 332 610 Z" class="shoe" />
+  <path d="M 330 607 L 370 599 L 372 606 L 332 614 Z" class="sole" />
+  <!-- Circular arrow around lifted ankle -->
+  <path d="M 314 574 A 38 15 0 1 1 312 586" fill="none" stroke="#1F5E4B" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arrowGreen)" />
+  <!-- Shirt -->
+  <path d="M 242 332 L 328 332 L 342 374 L 320 382 L 322 464 L 248 464 L 250 382 L 228 374 Z" class="shirt" />
+  <!-- Head -->
+  <rect x="275" y="308" width="20" height="26" rx="8" class="skin" />
+  <circle cx="285" cy="285" r="29" class="skin" />
+  <path d="M 256 284 A 29 29 0 0 1 314 284 Q 285 268 256 284 Z" class="hair" />
+  <circle cx="275" cy="284" r="2.8" fill="#2C3A35" />
+  <circle cx="295" cy="284" r="2.8" fill="#2C3A35" />
+  <path d="M 278 296 Q 285 302 292 296" fill="none" stroke="#2C3A35" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Panel 1 Text -->
+  <text x="287" y="732" text-anchor="middle" class="font card-desc" font-weight="700">單手扶牆保持平衡，單腳微抬離地</text>
+  <text x="287" y="766" text-anchor="middle" class="font card-desc">順時針、逆時針慢轉腳踝各 10 圈</text>
+  <rect x="112" y="786" width="350" height="40" rx="20" fill="#E6F0EC" />
+  <text x="287" y="813" text-anchor="middle" class="font note-text">兩腳交替｜喚醒踝關節潤滑度</text>
+
+  <!-- Panel 2 -->
+  <rect x="565" y="130" width="470" height="718" rx="28" fill="#FFFFFF" stroke="#D7E4DD" stroke-width="3" />
+  <rect x="589" y="156" width="110" height="40" rx="20" fill="#1F5E4B" />
+  <text x="644" y="183" text-anchor="middle" class="font badge-text">步驟 2</text>
+  <text x="715" y="184" class="font card-title">扶牆雙腳提踵喚醒</text>
+
+  <!-- Panel 2 Stage -->
+  <rect x="595" y="216" width="410" height="475" rx="20" fill="#F4F8F6" />
+  <rect x="935" y="246" width="32" height="394" rx="4" class="wall" />
+  <line x1="615" y1="640" x2="985" y2="640" stroke="#2C3A35" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Volunteer 2 (Side View) -->
+  <!-- Arms reaching to wall -->
+  <path d="M 792 346 L 860 364 L 930 338" fill="none" stroke="#2C3A35" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 792 346 L 860 364 L 930 338" fill="none" stroke="#F2C6A0" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 932 325 L 932 350" stroke="#2C3A35" stroke-width="12" stroke-linecap="round" />
+  <path d="M 932 326 L 932 349" stroke="#F2C6A0" stroke-width="7" stroke-linecap="round" />
+  <!-- Legs straight, heels lifted -->
+  <path d="M 756 460 L 760 546 L 764 602 L 796 602 L 800 544 L 806 460 Z" class="pants" />
+  <!-- Raised Shoe (heel lifted off floor line y=640, forefoot resting on y=640) -->
+  <path d="M 762 600 L 796 600 L 836 626 L 832 634 L 788 626 L 758 612 Z" class="shoe" />
+  <path d="M 756 612 L 790 626 L 836 632 L 836 639 L 786 634 L 753 619 Z" class="sole" />
+  <!-- Upward arrow behind heel -->
+  <line x1="732" y1="628" x2="732" y2="574" stroke="#1F5E4B" stroke-width="5" stroke-linecap="round" marker-end="url(#arrowGreen)" />
+  <!-- Shirt -->
+  <path d="M 754 334 L 806 334 L 814 462 L 754 462 Z" class="shirt" />
+  <path d="M 776 338 L 814 344 L 822 378 L 784 378 Z" class="shirt" />
+  <!-- Head side -->
+  <rect x="772" y="308" width="20" height="28" rx="8" class="skin" />
+  <circle cx="786" cy="283" r="28" class="skin" />
+  <path d="M 758 286 A 28 28 0 0 1 813 274 Q 786 266 758 286 Z" class="hair" />
+  <circle cx="801" cy="281" r="2.8" fill="#2C3A35" />
+  <path d="M 800 295 Q 807 297 811 294" fill="none" stroke="#2C3A35" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Panel 2 Text -->
+  <text x="800" y="732" text-anchor="middle" class="font card-desc" font-weight="700">雙手輕扶牆面、膝蓋打直慢慢踮腳</text>
+  <text x="800" y="766" text-anchor="middle" class="font card-desc">重複 12–15 下，啟動小腿幫浦循環</text>
+  <rect x="625" y="786" width="350" height="40" rx="20" fill="#E6F0EC" />
+  <text x="800" y="813" text-anchor="middle" class="font note-text">節奏穩慢｜不須急促跳動</text>
+
+  <!-- Panel 3 -->
+  <rect x="1078" y="130" width="470" height="718" rx="28" fill="#FFFFFF" stroke="#D7E4DD" stroke-width="3" />
+  <rect x="1102" y="156" width="110" height="40" rx="20" fill="#1F5E4B" />
+  <text x="1157" y="183" text-anchor="middle" class="font badge-text">步驟 3</text>
+  <text x="1228" y="184" class="font card-title">推牆拉小腿弓箭步</text>
+
+  <!-- Panel 3 Stage -->
+  <rect x="1108" y="216" width="410" height="475" rx="20" fill="#F4F8F6" />
+  <rect x="1454" y="246" width="32" height="394" rx="4" class="wall" />
+  <line x1="1124" y1="640" x2="1496" y2="640" stroke="#2C3A35" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Volunteer 3 (Lunge, Back Heel 100% FLAT on floor y=640) -->
+  <!-- Arms pushing wall -->
+  <path d="M 1344 356 L 1396 360 L 1448 342" fill="none" stroke="#2C3A35" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1344 356 L 1396 360 L 1448 342" fill="none" stroke="#F2C6A0" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1450 328 L 1450 354" stroke="#2C3A35" stroke-width="12" stroke-linecap="round" />
+  <path d="M 1450 329 L 1450 353" stroke="#F2C6A0" stroke-width="7" stroke-linecap="round" />
+  <!-- Back Leg (STRAIGHT) + Front Leg (BENT) -->
+  <!-- Back leg straight from hip (1276,472) down to ankle (1186,614) -->
+  <path d="M 1260 462 L 1220 538 L 1178 614 L 1206 620 L 1252 544 L 1296 472 L 1316 462 Z" class="pants" />
+  <!-- Front leg bent from hip (1302,464) to knee (1388,522) down to ankle (1386,614) -->
+  <path d="M 1286 464 L 1366 520 L 1368 616 L 1398 616 L 1404 514 L 1326 458 Z" class="pants" />
+  <!-- Back Shoe: 100% FLAT ON FLOOR LINE y=640 -->
+  <path d="M 1172 612 L 1208 616 L 1236 631 L 1168 631 Z" class="shoe" />
+  <rect x="1166" y="631" width="72" height="9" rx="3" class="sole" />
+  <!-- Front Shoe: FLAT ON FLOOR LINE y=640 -->
+  <path d="M 1366 614 L 1400 614 L 1432 631 L 1364 631 Z" class="shoe" />
+  <rect x="1362" y="631" width="72" height="9" rx="3" class="sole" />
+  <!-- Green Highlight Ring & Callout on Back Heel -->
+  <circle cx="1182" cy="634" r="22" fill="none" stroke="#1F5E4B" stroke-width="4" stroke-dasharray="6 4" />
+  <rect x="1116" y="544" width="166" height="40" rx="12" fill="#1F5E4B" />
+  <text x="1199" y="570" text-anchor="middle" class="font badge-text" font-size="18">後腳跟完全貼地!</text>
+  <line x1="1182" y1="584" x2="1182" y2="610" stroke="#1F5E4B" stroke-width="3.5" marker-end="url(#arrowGreen)" />
+  <!-- Straight back knee indicator -->
+  <text x="1202" y="492" text-anchor="middle" class="font note-text" font-size="17">後膝伸直</text>
+  <!-- Shirt tilted slightly forward -->
+  <path d="M 1296 336 L 1354 348 L 1326 468 L 1266 456 Z" class="shirt" />
+  <path d="M 1322 346 L 1362 356 L 1364 388 L 1324 382 Z" class="shirt" />
+  <!-- Head -->
+  <rect x="1326" y="312" width="20" height="28" rx="8" class="skin" transform="rotate(10 1336 326)" />
+  <circle cx="1344" cy="288" r="28" class="skin" />
+  <path d="M 1316 288 A 28 28 0 0 1 1372 280 Q 1344 270 1316 288 Z" class="hair" />
+  <circle cx="1359" cy="286" r="2.8" fill="#2C3A35" />
+  <path d="M 1358 300 Q 1365 302 1368 299" fill="none" stroke="#2C3A35" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Panel 3 Text -->
+  <text x="1313" y="732" text-anchor="middle" class="font card-desc" font-weight="700">前膝微彎、後腿伸直，身體前傾推牆</text>
+  <text x="1313" y="766" text-anchor="middle" class="font card-desc">停留 20–30 秒 × 左右各 2 次</text>
+  <rect x="1138" y="786" width="350" height="40" rx="20" fill="#E6F0EC" />
+  <text x="1313" y="813" text-anchor="middle" class="font note-text">膝直拉腓腸肌｜微彎拉比目魚肌</text>
+</svg>

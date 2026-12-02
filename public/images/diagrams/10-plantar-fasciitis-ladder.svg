@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .font { font-family: 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', sans-serif; }
+      .title { font-size: 35px; font-weight: 800; fill: #2C3A35; }
+      .subtitle { font-size: 20px; font-weight: 500; fill: #4B5E57; }
+      .step-title { font-size: 25px; font-weight: 800; fill: #1F5E4B; }
+      .step-time { font-size: 19px; font-weight: 800; fill: #FFFFFF; }
+      .item-head { font-size: 19px; font-weight: 800; fill: #2C3A35; }
+      .item-desc { font-size: 17.5px; font-weight: 500; fill: #4B5E57; }
+      .grade-a { font-size: 15px; font-weight: 800; fill: #FFFFFF; }
+      .warn-title { font-size: 22px; font-weight: 800; fill: #C81E1E; }
+      .warn-desc { font-size: 18px; font-weight: 600; fill: #2C3A35; }
+    </style>
+    <marker id="arrowStep" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1F5E4B" />
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FAFAF7" />
+  <text x="800" y="58" text-anchor="middle" class="font title">足底筋膜炎 3 階梯實證醫療路徑（JOSPT 2023 &amp; BJSM 2021）</text>
+  <text x="800" y="94" text-anchor="middle" class="font subtitle">現代治療核心：從「被動打針電療」轉向「階梯式多模式保守治療＋漸進式負荷管理」</text>
+
+  <!-- TIER 1 (Left, Largest) -->
+  <rect x="48" y="140" width="500" height="534" rx="24" fill="#FFFFFF" stroke="#1F5E4B" stroke-width="3.5" />
+  <rect x="76" y="164" width="276" height="38" rx="19" fill="#1F5E4B" />
+  <text x="214" y="190" text-anchor="middle" class="font step-time">第 1 階梯｜前 4–6 週首選</text>
+  <text x="76" y="240" class="font step-title">核心保守與物理治療</text>
+
+  <g transform="translate(76, 260)">
+    <rect x="0" y="0" width="444" height="174" rx="16" fill="#E6F0EC" />
+    <rect x="14" y="14" width="128" height="28" rx="14" fill="#1F5E4B" />
+    <text x="78" y="34" text-anchor="middle" class="font grade-a">Grade A 強實證</text>
+    <text x="14" y="70" class="font item-head">• 足底筋膜＋小腿伸展（短/長期皆有效）</text>
+    <text x="14" y="100" class="font item-head">• 徒手關節／軟組織鬆動治療</text>
+    <text x="14" y="130" class="font item-head">• 短期足部貼紮（低染／肌內效 ≤6 週併用）</text>
+    <text x="14" y="160" class="font item-head">• 夜間副木（晨起劇痛者戴 1–3 個月）</text>
+  </g>
+
+  <g transform="translate(76, 448)">
+    <rect x="0" y="0" width="444" height="132" rx="16" fill="#F4F8F6" stroke="#D7E4DD" stroke-width="2" />
+    <rect x="14" y="12" width="128" height="28" rx="14" fill="#2A7B64" />
+    <text x="78" y="32" text-anchor="middle" class="font grade-a">Grade B 中實證</text>
+    <text x="14" y="66" class="font item-head">• 足踝肌力阻力訓練（Rathleff 提踵）</text>
+    <text x="14" y="94" class="font item-head">• 乾針治療（搭配居家運動中期效益佳）</text>
+    <text x="14" y="120" class="font item-head">• 低能量雷射 LLLT（短期止痛輔助）</text>
+  </g>
+
+  <text x="76" y="616" class="font item-head" fill="#1F5E4B">+ 負荷管理、選鞋、減重衛教（Grade E / 第一線共識）</text>
+  <text x="76" y="646" class="font item-desc">同步執行 4–6 週改善不佳，再進入第 2 階梯</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="556" y1="408" x2="594" y2="408" stroke="#1F5E4B" stroke-width="5" marker-end="url(#arrowStep)" />
+
+  <!-- TIER 2 (Middle) -->
+  <rect x="604" y="140" width="484" height="534" rx="24" fill="#FFFFFF" stroke="#D97706" stroke-width="3.5" />
+  <rect x="632" y="164" width="310" height="38" rx="19" fill="#D97706" />
+  <text x="787" y="190" text-anchor="middle" class="font step-time">第 2 階梯｜4–6 週未明顯改善</text>
+  <text x="632" y="240" class="font step-title" fill="#B45309">進階非侵入與再生注射</text>
+
+  <g transform="translate(632, 260)">
+    <rect x="0" y="0" width="428" height="128" rx="16" fill="#FEF3C7" />
+    <text x="16" y="34" class="font item-head" fill="#B45309">1. 體外震波治療（ESWT）— 非侵入首選</text>
+    <text x="16" y="64" class="font item-desc">• BJSM 列第 2 階梯首選；3–6 個月止痛與</text>
+    <text x="16" y="90" class="font item-desc">  筋膜修復優於類固醇（PMID: 38738305）。</text>
+    <text x="16" y="116" class="font item-desc">• 中強度整體較佳；放射震波不打麻藥較好。</text>
+  </g>
+
+  <g transform="translate(632, 402)">
+    <rect x="0" y="0" width="428" height="150" rx="16" fill="#FFFBEB" stroke="#FCD34D" stroke-width="2" />
+    <text x="16" y="34" class="font item-head" fill="#B45309">2. 注射與再生療法（短 vs 中長期消長）</text>
+    <text x="16" y="64" class="font item-desc">• 葡萄糖增生療法／PRP：中長期（3–12 月）</text>
+    <text x="16" y="90" class="font item-desc">  止痛與功能優於類固醇（惟實證確定性偏低）。</text>
+    <text x="16" y="118" class="font item-desc">• 類固醇注射（CSI）：僅短期止痛（≤4–6 週），</text>
+    <text x="16" y="142" class="font item-desc" fill="#C81E1E">  反覆注射具脂肪墊萎縮與筋膜斷裂風險！</text>
+  </g>
+
+  <text x="632" y="590" class="font item-head" fill="#1F5E4B">3. 客製化鞋墊（BJSM 第 3 階梯／Grade C 併用）</text>
+  <text x="632" y="622" class="font item-desc">須持續搭配伸展與漸進肌力訓練，才不會復發。</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="1096" y1="408" x2="1134" y2="408" stroke="#1F5E4B" stroke-width="5" marker-end="url(#arrowStep)" />
+
+  <!-- TIER 3 (Right) -->
+  <rect x="1144" y="140" width="408" height="534" rx="24" fill="#FFFFFF" stroke="#4B5E57" stroke-width="3" />
+  <rect x="1172" y="164" width="318" height="38" rx="19" fill="#4B5E57" />
+  <text x="1331" y="190" text-anchor="middle" class="font step-time">第 3 階梯｜≥6–12 個月頑固痛</text>
+  <text x="1172" y="240" class="font step-title" fill="#2C3A35">微創與足踝手術評估</text>
+
+  <g transform="translate(1172, 260)">
+    <rect x="0" y="0" width="352" height="172" rx="16" fill="#F3F4F6" />
+    <text x="16" y="34" class="font item-head">1. 射頻微肌腱切開術（Topaz）</text>
+    <text x="16" y="64" class="font item-desc">• 2025 統合（PMID: 40283673）：</text>
+    <text x="16" y="92" class="font item-desc">  VAS 降 5.9 分、AOFAS 升 32.8 分，</text>
+    <text x="16" y="120" class="font item-desc">  併發症率約 3%（多屬觀察性研究，</text>
+    <text x="16" y="148" class="font item-desc">  屬中低證據力之二／三線選項）。</text>
+  </g>
+
+  <g transform="translate(1172, 446)">
+    <rect x="0" y="0" width="352" height="162" rx="16" fill="#F3F4F6" />
+    <text x="16" y="34" class="font item-head">2. 內視鏡筋膜／腓腸肌鬆解術</text>
+    <text x="16" y="64" class="font item-desc">• 2026 NMA（PMID: 42604712）：</text>
+    <text x="16" y="92" class="font item-desc">  內視鏡優於傳統開放術式；</text>
+    <text x="16" y="120" class="font item-desc">  因具足弓塌陷等手術風險，</text>
+    <text x="16" y="146" class="font item-desc">  僅限極少數長期保守無效個案。</text>
+  </g>
+
+  <text x="1172" y="636" class="font item-desc" font-weight="700">務必先經軟組織超音波確認診斷！</text>
+
+  <!-- Bottom Highlighted Anti-Recommendation Box -->
+  <rect x="48" y="698" width="1504" height="168" rx="22" fill="#FEE2E2" stroke="#C81E1E" stroke-width="3" />
+  <text x="80" y="742" class="font warn-title">⚠️ JOSPT 2023 實證明確「不建議／防踩雷」項目（別白花時間與金錢！）</text>
+  <text x="80" y="786" class="font warn-desc">1. 治療性超音波（Therapeutic Ultrasound）：<tspan fill="#C81E1E" font-weight="800">Grade A 負向強烈反對</tspan>用來輔助伸展，已證實無額外臨床止痛或恢復效益。</text>
+  <text x="80" y="828" class="font warn-desc">2. 只買鞋墊當「唯一」短期止痛法：<tspan fill="#C81E1E" font-weight="800">Grade B 負向反對單獨使用</tspan>；單一公版預製鞋墊整體無效，鞋墊僅能作為搭配伸展訓練的輔助（Grade C）。</text>
+</svg>

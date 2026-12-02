@@ -1,0 +1,39 @@
+:root {
+  --bg-page: #FAFAF7;
+  --bg-surface: #FFFFFF;
+  --bg-soft: #E6F0EC;
+  --bg-subtle: #F4F8F6;
+
+  --brand-primary: #1F5E4B;
+  --brand-dark: #154335;
+  --brand-light: #2A7B64;
+
+  --accent-amber: #B45309;
+  --accent-amber-bg: #FEF3C7;
+  --accent-amber-border: #F59E0B;
+
+  --danger-red: #C81E1E;
+  --danger-bg: #FEE2E2;
+  --danger-border: #FCA5A5;
+
+  --text-primary: #1E2925;
+  --text-secondary: #475852;
+  --border-default: #D7E4DD;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --shadow-soft: 0 2px 10px rgba(31, 94, 75, 0.06);
+}
+
+html[data-font-scale='normal'] {
+  font-size: 16px;
+}
+
+html[data-font-scale='large'] {
+  font-size: 19px;
+}
+
+html[data-font-scale='xlarge'] {
+  font-size: 22px;
+}

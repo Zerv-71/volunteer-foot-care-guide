@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .font { font-family: 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', sans-serif; }
+    </style>
+    <linearGradient id="legGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DAA076" />
+      <stop offset="32%" stop-color="#F2C6A0" />
+      <stop offset="68%" stop-color="#F7D9BC" />
+      <stop offset="100%" stop-color="#DC9F73" />
+    </linearGradient>
+    <radialGradient id="soleGrad" cx="48%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#F7D9BC" />
+      <stop offset="68%" stop-color="#F0BF96" />
+      <stop offset="100%" stop-color="#D99B6E" />
+    </radialGradient>
+    <marker id="arrowUp" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1F5E4B" />
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FAFAF7" />
+  <text x="800" y="54" text-anchor="middle" class="font" style="font-size:35px;font-weight:800;fill:#2C3A35;">小腿與足底放鬆地圖：4 大安全按壓區 vs 5 大解剖紅燈禁區</text>
+  <text x="800" y="90" text-anchor="middle" class="font" style="font-size:20px;font-weight:500;fill:#4B5E57;">綠色區才可按壓或滾筒｜紅色區神經、血管表淺或為硬骨突，務必繞開！</text>
+
+  <!-- ==================== VIEW 1: POSTERIOR CALF (REALISTIC ANATOMY) ==================== -->
+  <rect x="40" y="112" width="490" height="690" rx="26" fill="#FFFFFF" stroke="#D7E4DD" stroke-width="3" />
+  <text x="285" y="154" text-anchor="middle" class="font" style="font-size:24px;font-weight:800;fill:#1F5E4B;">視角一：小腿後側（真實背面解剖）</text>
+
+  <!-- Realistic Posterior Lower Leg & Heel (x centered ~154) -->
+  <g transform="translate(0, 4)">
+    <!-- Outer silhouette: upper knee -> popliteal -> gastrocnemius medial/lateral flare -> soleus taper -> Achilles -> asym malleoli -> rounded heel -->
+    <path d="M 118 188
+             L 190 188
+             C 192 214, 198 232, 204 256
+             C 214 294, 214 334, 200 368
+             C 190 392, 180 416, 174 452
+             C 170 482, 170 510, 174 528
+             C 178 538, 178 548, 174 558
+             C 180 572, 180 594, 168 606
+             C 160 614, 146 614, 138 606
+             C 126 594, 126 572, 132 558
+             C 128 546, 128 536, 132 524
+             C 136 504, 136 476, 130 448
+             C 124 414, 112 388, 102 362
+             C 88 326, 92 284, 106 248
+             C 114 228, 118 210, 118 188 Z"
+          fill="url(#legGrad)" stroke="#3A2F2A" stroke-width="3" stroke-linejoin="round" />
+
+    <!-- Anatomical Details: Popliteal Crease, Gastrocnemius Two Heads, Achilles Contour, Asymmetric Malleoli -->
+    <path d="M 122 224 Q 154 234, 186 224" fill="none" stroke="#B67C52" stroke-width="2.5" stroke-linecap="round" />
+    <!-- Medial (right side here, slightly lower) & Lateral Gastrocnemius muscle heads -->
+    <path d="M 154 252 L 154 366" fill="none" stroke="#C58B61" stroke-width="2" opacity="0.7" />
+    <path d="M 106 346 Q 128 378, 152 368" fill="none" stroke="#B67C52" stroke-width="2.5" stroke-linecap="round" opacity="0.75" />
+    <path d="M 198 354 Q 178 386, 156 372" fill="none" stroke="#B67C52" stroke-width="2.5" stroke-linecap="round" opacity="0.75" />
+    <!-- Achilles Tendon Shading Edges -->
+    <path d="M 142 396 C 145 452, 144 510, 140 554" fill="none" stroke="#C58B61" stroke-width="2" opacity="0.8" />
+    <path d="M 164 396 C 161 452, 162 510, 166 554" fill="none" stroke="#C58B61" stroke-width="2" opacity="0.8" />
+    <!-- Medial malleolus (higher) & Lateral malleolus (lower) -->
+    <ellipse cx="172" cy="532" rx="6" ry="10" fill="#FCE5CF" opacity="0.65" />
+    <ellipse cx="134" cy="544" rx="6" ry="10" fill="#FCE5CF" opacity="0.65" />
+
+    <!-- Red Zone A: Popliteal Fossa -->
+    <ellipse cx="154" cy="224" rx="31" ry="15" fill="#FEE2E2" fill-opacity="0.85" stroke="#C81E1E" stroke-width="2.8" />
+    <circle cx="154" cy="224" r="13" fill="#C81E1E" />
+    <text x="154" y="230" text-anchor="middle" class="font" style="font-size:15px;font-weight:800;fill:#FFFFFF;">A</text>
+
+    <!-- Safe Zone 1: Gastrocnemius Two Heads -->
+    <ellipse cx="153" cy="312" rx="45" ry="54" fill="#1F5E4B" fill-opacity="0.20" stroke="#1F5E4B" stroke-width="2.8" stroke-dasharray="6 4" />
+    <line x1="153" y1="350" x2="153" y2="274" stroke="#1F5E4B" stroke-width="4" marker-end="url(#arrowUp)" />
+    <circle cx="153" cy="312" r="15" fill="#1F5E4B" />
+    <text x="153" y="318" text-anchor="middle" class="font" style="font-size:17px;font-weight:800;fill:#FFFFFF;">1</text>
+
+    <!-- Safe Zone 2: Soleus Lower Edges flanking Achilles -->
+    <ellipse cx="136" cy="424" rx="13" ry="30" fill="#1F5E4B" fill-opacity="0.22" stroke="#1F5E4B" stroke-width="2.5" />
+    <ellipse cx="170" cy="424" rx="13" ry="30" fill="#1F5E4B" fill-opacity="0.22" stroke="#1F5E4B" stroke-width="2.5" />
+    <circle cx="153" cy="424" r="15" fill="#1F5E4B" />
+    <text x="153" y="430" text-anchor="middle" class="font" style="font-size:17px;font-weight:800;fill:#FFFFFF;">2</text>
+
+    <!-- Red Zone C: Achilles Tendon Proper -->
+    <rect x="143" y="472" width="20" height="84" rx="10" fill="#FEE2E2" fill-opacity="0.88" stroke="#C81E1E" stroke-width="2.8" />
+    <circle cx="153" cy="514" r="13" fill="#C81E1E" />
+    <text x="153" y="520" text-anchor="middle" class="font" style="font-size:15px;font-weight:800;fill:#FFFFFF;">C</text>
+  </g>
+
+  <!-- Labels for View 1 -->
+  <g transform="translate(240, 194)">
+    <rect x="0" y="0" width="272" height="106" rx="14" fill="#FEE2E2" stroke="#C81E1E" stroke-width="2" />
+    <text x="14" y="30" class="font" style="font-size:18.5px;font-weight:800;fill:#C81E1E;">✕ A. 膝蓋正後方膕窩</text>
+    <text x="14" y="58" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">膕動靜脈與脛神經表淺，</text>
+    <text x="14" y="84" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">重壓或滾筒易傷神經血管。</text>
+  </g>
+  <g transform="translate(240, 316)">
+    <rect x="0" y="0" width="272" height="106" rx="14" fill="#E6F0EC" stroke="#1F5E4B" stroke-width="2" />
+    <text x="14" y="30" class="font" style="font-size:18.5px;font-weight:800;fill:#1F5E4B;">① 腓腸肌（向心推揉）</text>
+    <text x="14" y="58" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">小腿肚上 2/3 雙頭肉厚處，</text>
+    <text x="14" y="84" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">由腳踝往膝蓋方向上推。</text>
+  </g>
+  <g transform="translate(240, 438)">
+    <rect x="0" y="0" width="272" height="106" rx="14" fill="#E6F0EC" stroke="#1F5E4B" stroke-width="2" />
+    <text x="14" y="30" class="font" style="font-size:18.5px;font-weight:800;fill:#1F5E4B;">② 比目魚肌（兩側邊緣）</text>
+    <text x="14" y="58" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">小腿下 1/3 肌肉交界處，</text>
+    <text x="14" y="84" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">專按肌腱兩側軟肉區。</text>
+  </g>
+  <g transform="translate(240, 560)">
+    <rect x="0" y="0" width="272" height="106" rx="14" fill="#FEE2E2" stroke="#C81E1E" stroke-width="2" />
+    <text x="14" y="30" class="font" style="font-size:18.5px;font-weight:800;fill:#C81E1E;">✕ C. 阿基里斯腱本體</text>
+    <text x="14" y="58" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">血循少且易發炎，請按上</text>
+    <text x="14" y="84" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">方肌肉，勿猛壓肌腱本身。</text>
+  </g>
+  <line x1="185" y1="228" x2="240" y2="236" stroke="#C81E1E" stroke-width="2.5" stroke-dasharray="4 3" />
+  <line x1="198" y1="316" x2="240" y2="356" stroke="#1F5E4B" stroke-width="2.5" stroke-dasharray="4 3" />
+  <line x1="183" y1="428" x2="240" y2="480" stroke="#1F5E4B" stroke-width="2.5" stroke-dasharray="4 3" />
+  <line x1="163" y1="518" x2="240" y2="606" stroke="#C81E1E" stroke-width="2.5" stroke-dasharray="4 3" />
+
+  <text x="285" y="736" text-anchor="middle" class="font" style="font-size:18px;font-weight:800;fill:#1F5E4B;">✓ 坐姿 4 字翹腳、膝蓋微彎時小腿最鬆</text>
+  <text x="285" y="768" text-anchor="middle" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">滾筒請壓 ①② 區，絕勿滾上膝窩 A！</text>
+
+  <!-- ==================== VIEW 2: ANTEROLATERAL LOWER LEG (REALISTIC ANATOMY) ==================== -->
+  <rect x="555" y="112" width="490" height="690" rx="26" fill="#FFFFFF" stroke="#D7E4DD" stroke-width="3" />
+  <text x="800" y="154" text-anchor="middle" class="font" style="font-size:24px;font-weight:800;fill:#1F5E4B;">視角二：小腿前外側與內踝</text>
+
+  <!-- Realistic Anterolateral Lower Leg + Dorsum of Foot -->
+  <g transform="translate(0, 4)">
+    <path d="M 632 188
+             L 702 188
+             C 708 214, 718 238, 722 268
+             C 728 318, 724 374, 710 434
+             C 702 470, 696 504, 696 534
+             C 700 546, 704 556, 704 568
+             C 702 586, 684 596, 654 596
+             L 592 596
+             C 574 596, 570 582, 586 570
+             C 608 554, 634 540, 646 518
+             C 648 486, 646 446, 644 398
+             C 640 342, 636 286, 630 240
+             C 626 218, 628 202, 632 188 Z"
+          fill="url(#legGrad)" stroke="#3A2F2A" stroke-width="3" stroke-linejoin="round" />
+
+    <!-- Realistic Knee Patella & Fibular Head & Tibia Crest & Lateral Malleolus & Toes -->
+    <ellipse cx="648" cy="210" rx="18" ry="15" fill="#F7D9BC" stroke="#B67C52" stroke-width="2" />
+    <path d="M 642 232 L 642 254" stroke="#B67C52" stroke-width="3" stroke-linecap="round" opacity="0.7" />
+    <!-- Lateral Malleolus highlight -->
+    <circle cx="678" cy="540" r="10" fill="#FCE5CF" stroke="#C58B61" stroke-width="1.8" opacity="0.8" />
+    <!-- Realistic front toes contour -->
+    <path d="M 594 580 C 602 574, 612 576, 616 588" fill="none" stroke="#9C6A48" stroke-width="2" stroke-linecap="round" />
+    <path d="M 612 582 C 620 578, 628 580, 632 590" fill="none" stroke="#9C6A48" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Red Zone B: Fibular Head (Peroneal Nerve) -->
+    <circle cx="712" cy="256" r="15" fill="#FEE2E2" stroke="#C81E1E" stroke-width="2.8" />
+    <circle cx="712" cy="256" r="12" fill="#C81E1E" />
+    <text x="712" y="262" text-anchor="middle" class="font" style="font-size:15px;font-weight:800;fill:#FFFFFF;">B</text>
+
+    <!-- Red Zone E: Anterior Tibial Crest -->
+    <rect x="638" y="286" width="14" height="214" rx="7" fill="#FEE2E2" fill-opacity="0.88" stroke="#C81E1E" stroke-width="2.5" />
+    <circle cx="645" cy="394" r="13" fill="#C81E1E" />
+    <text x="645" y="400" text-anchor="middle" class="font" style="font-size:15px;font-weight:800;fill:#FFFFFF;">E</text>
+
+    <!-- Safe Zone 3: Tibialis Anterior & Peroneals -->
+    <ellipse cx="688" cy="376" rx="22" ry="82" fill="#1F5E4B" fill-opacity="0.20" stroke="#1F5E4B" stroke-width="2.8" stroke-dasharray="6 4" />
+    <circle cx="688" cy="376" r="15" fill="#1F5E4B" />
+    <text x="688" y="382" text-anchor="middle" class="font" style="font-size:17px;font-weight:800;fill:#FFFFFF;">3</text>
+
+    <!-- Red Zone C: Tarsal Tunnel (posterior to medial malleolus) -->
+    <circle cx="696" cy="542" r="14" fill="#FEE2E2" stroke="#C81E1E" stroke-width="2.8" />
+    <circle cx="696" cy="542" r="12" fill="#C81E1E" />
+    <text x="696" y="548" text-anchor="middle" class="font" style="font-size:15px;font-weight:800;fill:#FFFFFF;">C</text>
+  </g>
+
+  <!-- Labels for View 2 -->
+  <g transform="translate(754, 194)">
+    <rect x="0" y="0" width="272" height="114" rx="14" fill="#FEE2E2" stroke="#C81E1E" stroke-width="2" />
+    <text x="14" y="30" class="font" style="font-size:18.5px;font-weight:800;fill:#C81E1E;">✕ B. 膝外側「腓骨頭」</text>
+    <text x="14" y="58" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">腓總神經緊貼骨面繞行，</text>
+    <text x="14" y="84" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">壓到易發小腿電麻或垂足。</text>
+  </g>
+  <g transform="translate(754, 326)">
+    <rect x="0" y="0" width="272" height="116" rx="14" fill="#E6F0EC" stroke="#1F5E4B" stroke-width="2" />
+    <text x="14" y="30" class="font" style="font-size:18.5px;font-weight:800;fill:#1F5E4B;">③ 脛前肌與腓骨肌群</text>
+    <text x="14" y="58" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">摸到脛骨後往外側移 1–2</text>
+    <text x="14" y="84" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">指幅肉厚區，由下往上推。</text>
+  </g>
+  <g transform="translate(754, 460)">
+    <rect x="0" y="0" width="272" height="106" rx="14" fill="#FEE2E2" stroke="#C81E1E" stroke-width="2" />
+    <text x="14" y="30" class="font" style="font-size:18.5px;font-weight:800;fill:#C81E1E;">✕ E. 脛骨正前方骨緣</text>
+    <text x="14" y="58" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">皮下即硬骨無肌肉保護，</text>
+    <text x="14" y="84" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">滾筒切忌直接碾壓骨面。</text>
+  </g>
+  <g transform="translate(754, 584)">
+    <rect x="0" y="0" width="272" height="106" rx="14" fill="#FEE2E2" stroke="#C81E1E" stroke-width="2" />
+    <text x="14" y="30" class="font" style="font-size:18.5px;font-weight:800;fill:#C81E1E;">✕ C. 內踝後方跗管區</text>
+    <text x="14" y="58" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">內踝後方為脛後神經血管</text>
+    <text x="14" y="84" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">重要通道，避免深挖重按。</text>
+  </g>
+  <line x1="727" y1="260" x2="754" y2="252" stroke="#C81E1E" stroke-width="2.5" stroke-dasharray="4 3" />
+  <line x1="710" y1="380" x2="754" y2="384" stroke="#1F5E4B" stroke-width="2.5" stroke-dasharray="4 3" />
+  <line x1="654" y1="454" x2="754" y2="508" stroke="#C81E1E" stroke-width="2.5" stroke-dasharray="4 3" />
+  <line x1="710" y1="546" x2="754" y2="634" stroke="#C81E1E" stroke-width="2.5" stroke-dasharray="4 3" />
+
+  <text x="800" y="736" text-anchor="middle" class="font" style="font-size:18px;font-weight:800;fill:#1F5E4B;">✓ 滾筒按 ③ 區時，至膝下四指幅即停止</text>
+  <text x="800" y="768" text-anchor="middle" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">避開 B 腓骨頭與 E 脛骨稜！</text>
+
+  <!-- ==================== VIEW 3: REALISTIC ASYMMETRIC PLANTAR FOOT SOLE ==================== -->
+  <rect x="1070" y="112" width="490" height="690" rx="26" fill="#FFFFFF" stroke="#D7E4DD" stroke-width="3" />
+  <text x="1315" y="154" text-anchor="middle" class="font" style="font-size:24px;font-weight:800;fill:#1F5E4B;">視角三：真實腳掌足底面（右腳）</text>
+
+  <!-- Realistic Asymmetric Human Plantar Foot (Medial arch on LEFT, Lateral border on RIGHT) -->
+  <g transform="translate(2, 6)">
+    <!-- Main Plantar Foot Silhouette (realistic forefoot ball width -> curved medial arch -> narrower rounded heel) -->
+    <path d="M 1138 258
+             C 1114 266, 1106 294, 1116 330
+             C 1132 376, 1148 408, 1146 452
+             C 1144 494, 1126 524, 1128 564
+             C 1130 598, 1154 614, 1180 612
+             C 1208 610, 1226 588, 1230 550
+             C 1234 504, 1238 450, 1244 398
+             C 1250 352, 1256 324, 1246 298
+             C 1238 278, 1218 262, 1196 254
+             C 1176 248, 1154 252, 1138 258 Z"
+          fill="url(#soleGrad)" stroke="#3A2F2A" stroke-width="3" stroke-linejoin="round" />
+
+    <!-- Realistic Nested 5 Toes (Great Toe Hallux -> 5th Toe Pinky, anatomically angled cascade) -->
+    <!-- Toe 1: Great Toe (Hallux) -->
+    <path d="M 1114 252 C 1106 226, 1114 202, 1134 202 C 1152 202, 1156 226, 1148 250 C 1138 258, 1122 258, 1114 252 Z"
+          fill="url(#soleGrad)" stroke="#3A2F2A" stroke-width="2.8" />
+    <!-- Toe 2 -->
+    <path d="M 1152 246 C 1149 224, 1154 206, 1168 206 C 1180 206, 1182 226, 1176 246 C 1168 252, 1158 252, 1152 246 Z"
+          fill="url(#soleGrad)" stroke="#3A2F2A" stroke-width="2.6" />
+    <!-- Toe 3 -->
+    <path d="M 1178 248 C 1176 228, 1182 214, 1194 214 C 1205 215, 1206 232, 1200 250 C 1192 254, 1184 254, 1178 248 Z"
+          fill="url(#soleGrad)" stroke="#3A2F2A" stroke-width="2.6" />
+    <!-- Toe 4 -->
+    <path d="M 1202 254 C 1202 238, 1208 226, 1219 226 C 1228 228, 1229 242, 1222 258 C 1214 260, 1206 260, 1202 254 Z"
+          fill="url(#soleGrad)" stroke="#3A2F2A" stroke-width="2.5" />
+    <!-- Toe 5 (Pinky Toe) -->
+    <path d="M 1224 266 C 1226 250, 1232 240, 1242 242 C 1250 245, 1250 258, 1242 274 C 1234 276, 1226 274, 1224 266 Z"
+          fill="url(#soleGrad)" stroke="#3A2F2A" stroke-width="2.5" />
+
+    <!-- Subtle realistic plantar shading: medial arch shadow & forefoot/heel pad lines -->
+    <path d="M 1146 368 Q 1168 424, 1142 504" fill="none" stroke="#C5885D" stroke-width="3.5" stroke-linecap="round" opacity="0.5" />
+    <path d="M 1126 322 Q 1182 342, 1236 330" fill="none" stroke="#C5885D" stroke-width="2.2" stroke-linecap="round" opacity="0.45" />
+
+    <!-- Red Zone D1: Forefoot Metatarsal Heads -->
+    <ellipse cx="1182" cy="304" rx="50" ry="24" fill="#FEE2E2" fill-opacity="0.85" stroke="#C81E1E" stroke-width="2.8" />
+    <circle cx="1182" cy="304" r="13" fill="#C81E1E" />
+    <text x="1182" y="310" text-anchor="middle" class="font" style="font-size:15px;font-weight:800;fill:#FFFFFF;">D</text>
+
+    <!-- Safe Zone 4: Medial & Mid Plantar Arch -->
+    <path d="M 1156 360 C 1178 360, 1212 374, 1216 426 C 1218 474, 1196 508, 1168 508 C 1146 508, 1148 468, 1150 426 C 1152 388, 1144 360, 1156 360 Z"
+          fill="#1F5E4B" fill-opacity="0.22" stroke="#1F5E4B" stroke-width="2.8" stroke-dasharray="6 4" />
+    <circle cx="1184" cy="430" r="15" fill="#1F5E4B" />
+    <text x="1184" y="436" text-anchor="middle" class="font" style="font-size:17px;font-weight:800;fill:#FFFFFF;">4</text>
+
+    <!-- Red Zone D2: Calcaneal Bone Attachment Point -->
+    <circle cx="1178" cy="560" r="26" fill="#FEE2E2" fill-opacity="0.88" stroke="#C81E1E" stroke-width="2.8" />
+    <circle cx="1178" cy="560" r="13" fill="#C81E1E" />
+    <text x="1178" y="566" text-anchor="middle" class="font" style="font-size:15px;font-weight:800;fill:#FFFFFF;">D</text>
+  </g>
+
+  <!-- Labels for View 3 -->
+  <g transform="translate(1274, 212)">
+    <rect x="0" y="0" width="268" height="122" rx="14" fill="#FEE2E2" stroke="#C81E1E" stroke-width="2" />
+    <text x="14" y="30" class="font" style="font-size:18.5px;font-weight:800;fill:#C81E1E;">✕ D. 前足蹠骨頭骨突</text>
+    <text x="14" y="58" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">前腳掌最凸硬骨處，重踩</text>
+    <text x="14" y="84" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">硬球或猛按易誘發蹠骨痛。</text>
+  </g>
+  <g transform="translate(1274, 354)">
+    <rect x="0" y="0" width="268" height="142" rx="14" fill="#E6F0EC" stroke="#1F5E4B" stroke-width="2" />
+    <text x="14" y="30" class="font" style="font-size:18.5px;font-weight:800;fill:#1F5E4B;">④ 足底足弓中段與內側緣</text>
+    <text x="14" y="58" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">拇指推揉或坐姿滾軟網球</text>
+    <text x="14" y="84" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">／冷凍水瓶之最佳安全區，</text>
+    <text x="14" y="110" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">可先微扳開腳趾再慢推。</text>
+  </g>
+  <g transform="translate(1274, 514)">
+    <rect x="0" y="0" width="268" height="136" rx="14" fill="#FEE2E2" stroke="#C81E1E" stroke-width="2" />
+    <text x="14" y="30" class="font" style="font-size:18.5px;font-weight:800;fill:#C81E1E;">✕ D. 腳跟骨正下方附著點</text>
+    <text x="14" y="58" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">高爾夫球／筋膜槍重壓此處</text>
+    <text x="14" y="84" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">最易越按越痛，加重足底</text>
+    <text x="14" y="110" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">筋膜微撕裂與滑囊發炎！</text>
+  </g>
+  <line x1="1234" y1="310" x2="1274" y2="282" stroke="#C81E1E" stroke-width="2.5" stroke-dasharray="4 3" />
+  <line x1="1218" y1="432" x2="1274" y2="426" stroke="#1F5E4B" stroke-width="2.5" stroke-dasharray="4 3" />
+  <line x1="1206" y1="566" x2="1274" y2="574" stroke="#C81E1E" stroke-width="2.5" stroke-dasharray="4 3" />
+
+  <text x="1315" y="736" text-anchor="middle" class="font" style="font-size:18px;font-weight:800;fill:#1F5E4B;">✓ 有明顯靜脈曲張、瘀青、水泡處皆不可按摩</text>
+  <text x="1315" y="768" text-anchor="middle" class="font" style="font-size:16.5px;font-weight:500;fill:#2C3A35;">請避開骨頭與腫脹處！</text>
+
+  <!-- Bottom Global Red Alert Banner -->
+  <rect x="40" y="818" width="1520" height="62" rx="16" fill="#C81E1E" />
+  <text x="800" y="857" text-anchor="middle" class="font" style="font-size:21.5px;font-weight:800;fill:#FFFFFF;">⚠️ 紅旗警訊：單側小腿異常腫脹發熱（防深層靜脈栓塞）、麻木冰冷、定點骨劇痛 → 嚴禁按摩熱敷，請立刻就醫！</text>
+</svg>

@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .font { font-family: 'Microsoft JhengHei', 'PingFang TC', 'Noto Sans TC', sans-serif; }
+    </style>
+    <linearGradient id="skinMain" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DDA57B" />
+      <stop offset="35%" stop-color="#F4CAA4" />
+      <stop offset="75%" stop-color="#F7D8BA" />
+      <stop offset="100%" stop-color="#E6B288" />
+    </linearGradient>
+    <linearGradient id="skinFoot" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#F7D8BA" />
+      <stop offset="55%" stop-color="#F1C39B" />
+      <stop offset="100%" stop-color="#D89E74" />
+    </linearGradient>
+    <radialGradient id="malleolus" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FCE5CF" />
+      <stop offset="65%" stop-color="#ECC097" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#D49A6E" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="towelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#EEF4F1" />
+      <stop offset="100%" stop-color="#D4E2DC" />
+    </linearGradient>
+    <marker id="arrowGreen" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#1F5E4B" />
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 12 12" refX="9" refY="6" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#D97706" />
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#FAFAF7" />
+  <text x="800" y="62" text-anchor="middle" class="font" style="font-size:35px;font-weight:800;fill:#2C3A35;">足底筋膜炎實證進階訓練：Rathleff 墊毛巾慢速單腳提踵</text>
+  <text x="800" y="98" text-anchor="middle" class="font" style="font-size:20px;font-weight:500;fill:#4B5E57;">JOSPT 2023 Grade B｜急性劇痛緩解後再導入，透過漸進機械負荷促進筋膜膠原重塑</text>
+
+  <!-- LEFT PANEL: Realistic Full-Body Demonstration -->
+  <rect x="48" y="128" width="560" height="722" rx="28" fill="#FFFFFF" stroke="#D7E4DD" stroke-width="3" />
+  <rect x="76" y="154" width="142" height="38" rx="19" fill="#1F5E4B" />
+  <text x="147" y="180" text-anchor="middle" class="font" style="font-size:18px;font-weight:800;fill:#FFFFFF;">全身站姿示範</text>
+  <text x="234" y="182" class="font" style="font-size:25px;font-weight:800;fill:#1F5E4B;">扶牆維持平衡、極慢速墊高</text>
+
+  <!-- Left Stage -->
+  <rect x="76" y="212" width="504" height="458" rx="20" fill="#F4F8F6" />
+  <rect x="478" y="232" width="32" height="404" rx="4" fill="#E5E8E6" stroke="#B8C2BD" stroke-width="2.5" />
+  <line x1="104" y1="636" x2="528" y2="636" stroke="#2C3A35" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Realistic Adult Volunteer Silhouette (accurate foot-to-height proportion) -->
+  <!-- Reaching arm -->
+  <path d="M 346 330 L 408 338 L 472 326" fill="none" stroke="#2C3A35" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 346 330 L 408 338 L 472 326" fill="none" stroke="#F1C39B" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 474 313 L 474 338" stroke="#2C3A35" stroke-width="10" stroke-linecap="round" />
+  <path d="M 474 314 L 474 337" stroke="#F1C39B" stroke-width="6" stroke-linecap="round" />
+
+  <!-- Non-standing leg (bent knee, compact proportional foot) -->
+  <path d="M 306 438 L 284 504 L 250 550 L 268 560 L 306 516 L 328 450 Z" fill="#33413C" stroke="#2C3A35" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 250 550 L 267 559 L 253 582 Q 246 588, 240 582 L 243 568 Z" fill="url(#skinFoot)" stroke="#2C3A35" stroke-width="2.5" stroke-linejoin="round" />
+
+  <!-- Standing leg (thigh + realistic calf + proportional 48px foot) -->
+  <path d="M 316 436 L 366 436 L 362 508 L 320 508 Z" fill="#33413C" stroke="#2C3A35" stroke-width="3" stroke-linejoin="round" />
+  <!-- Small rolled towel strictly under toes (x=376..396) -->
+  <rect x="376" y="624" width="22" height="12" rx="6" fill="url(#towelGrad)" stroke="#1F5E4B" stroke-width="2.2" />
+  <!-- Proportional lower leg & foot: heel lifted at y=612, MTP grounded at (368,634), toes dorsiflexed on towel to (394,622) -->
+  <path d="M 324 508 C 317 530, 318 552, 329 574 L 333 598 C 328 606, 330 614, 340 618 C 350 622, 360 632, 370 634 C 380 632, 389 628, 395 622 C 397 617, 392 615, 384 617 C 374 618, 362 606, 355 592 C 353 582, 354 574, 356 566 C 364 544, 362 526, 358 508 Z" fill="url(#skinMain)" stroke="#2C3A35" stroke-width="2.8" stroke-linejoin="round" />
+
+  <!-- Upward arrow behind heel -->
+  <line x1="304" y1="628" x2="304" y2="578" stroke="#1F5E4B" stroke-width="4.5" marker-end="url(#arrowGreen)" />
+
+  <!-- Torso & Shirt -->
+  <path d="M 310 318 L 366 318 L 368 438 L 312 438 Z" fill="#D7E8DF" stroke="#2C3A35" stroke-width="3" stroke-linejoin="round" />
+  <path d="M 332 322 L 366 328 L 372 358 L 338 354 Z" fill="#D7E8DF" stroke="#2C3A35" stroke-width="2.5" stroke-linejoin="round" />
+
+  <!-- Head -->
+  <rect x="330" y="294" width="18" height="26" rx="7" fill="url(#skinMain)" stroke="#2C3A35" stroke-width="2.5" />
+  <ellipse cx="342" cy="272" rx="24" ry="26" fill="url(#skinMain)" stroke="#2C3A35" stroke-width="2.8" />
+  <path d="M 318 272 A 24 25 0 0 1 366 266 Q 344 256 318 272 Z" fill="#2C3A35" />
+  <circle cx="355" cy="270" r="2.5" fill="#2C3A35" />
+  <path d="M 353 283 Q 359 285 362 282" fill="none" stroke="#2C3A35" stroke-width="2.2" stroke-linecap="round" />
+
+  <!-- Callouts on Left Panel -->
+  <rect x="96" y="232" width="210" height="42" rx="12" fill="#FFFFFF" stroke="#1F5E4B" stroke-width="2" />
+  <text x="201" y="259" text-anchor="middle" class="font" style="font-size:17.5px;font-weight:700;fill:#2C3A35;">扶牆不穩可改雙腳起步</text>
+
+  <rect x="342" y="520" width="118" height="34" rx="10" fill="#1F5E4B" />
+  <text x="401" y="543" text-anchor="middle" class="font" style="font-size:16px;font-weight:800;fill:#FFFFFF;">毛巾在腳趾下</text>
+  <line x1="396" y1="554" x2="389" y2="612" stroke="#1F5E4B" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arrowGreen)" />
+
+  <!-- Tempo Capsule -->
+  <rect x="76" y="688" width="504" height="82" rx="18" fill="#E6F0EC" />
+  <text x="328" y="720" text-anchor="middle" class="font" style="font-size:21px;font-weight:800;fill:#1F5E4B;">動作節奏：上舉 3 秒 → 頂端停 2 秒 → 放下 3 秒</text>
+  <text x="328" y="752" text-anchor="middle" class="font" style="font-size:18px;font-weight:600;fill:#2C3A35;">頻率：每隔一天做 1 次（給筋膜 48 小時修復）｜3 組 × 10–12 下</text>
+  <text x="328" y="810" text-anchor="middle" class="font" style="font-size:18.5px;font-weight:800;fill:#B45309;">⚠️ 訓練微痠（≤ 3–4/10 分）可接受；隔天痛加劇須減量</text>
+
+  <!-- RIGHT PANEL: True-Proportion Adult Foot & Ankle Anatomy (1 : 2.3 : 0.85 ratio) -->
+  <rect x="634" y="128" width="918" height="722" rx="28" fill="#FFFFFF" stroke="#1F5E4B" stroke-width="3.5" />
+  <rect x="666" y="154" width="196" height="38" rx="19" fill="#D97706" />
+  <text x="764" y="180" text-anchor="middle" class="font" style="font-size:18px;font-weight:800;fill:#FFFFFF;">真實足踝解剖放大</text>
+  <text x="880" y="182" class="font" style="font-size:25px;font-weight:800;fill:#1F5E4B;">毛巾捲只能墊在「五根腳趾正下方」</text>
+
+  <!-- Stage -->
+  <rect x="666" y="212" width="854" height="458" rx="22" fill="#F4F8F6" />
+
+  <!-- Floor Line (y=582) -->
+  <line x1="704" y1="582" x2="1484" y2="582" stroke="#2C3A35" stroke-width="4.5" stroke-linecap="round" />
+  <text x="714" y="618" class="font" style="font-size:18px;font-weight:600;fill:#4B5E57;">地面基準線</text>
+
+  <!-- Compact Rolled White Cotton Towel STRICTLY UNDER THE TOES (width 76px, height 44px: x=1188..1264, y=538..582) -->
+  <g>
+    <rect x="1188" y="538" width="76" height="44" rx="22" fill="url(#towelGrad)" stroke="#1F5E4B" stroke-width="3.2" />
+    <!-- Towel spiral end -->
+    <path d="M 1242 560 m -14, 0 a 14,14 0 1,0 28,0 a 10,10 0 1,0 -20,0 a 6,6 0 1,0 12,0" fill="none" stroke="#7FA898" stroke-width="2.4" />
+    <path d="M 1198 551 L 1222 551 M 1198 569 L 1222 569" stroke="#C5D9D0" stroke-width="2.2" stroke-linecap="round" />
+  </g>
+
+  <!-- Ground Contact Shadows -->
+  <ellipse cx="1144" cy="581" rx="34" ry="4.5" fill="#2C3A35" fill-opacity="0.18" />
+  <ellipse cx="1226" cy="581" rx="38" ry="4" fill="#2C3A35" fill-opacity="0.14" />
+
+  <!-- TRUE-PROPORTION ADULT RIGHT FOOT & ANKLE (Medial Profile)
+       Ankle width = 86px (x=978..1064 at y=356)
+       Heel-to-1st-MTP = 200px (976,474 -> 1148,578)
+       Sturdy Instep thickness = ~82px (dorsum 1132,448 -> arch 1072,514)
+       Hallux length = 74px (MTP 1184,553 -> tip 1254,518) -->
+  <path d="M 960 232
+           L 1060 232
+           C 1058 286, 1056 326, 1064 368
+           C 1084 404, 1110 426, 1132 448
+           C 1158 474, 1178 504, 1194 530
+           C 1216 520, 1234 510, 1250 510
+           C 1260 510, 1264 524, 1254 534
+           C 1236 550, 1206 566, 1174 576
+           C 1158 581, 1138 581, 1118 566
+           C 1094 548, 1080 532, 1064 516
+           C 1038 492, 1012 478, 976 474
+           C 954 472, 944 454, 948 430
+           C 952 406, 974 384, 978 356
+           C 982 324, 968 282, 960 232 Z"
+        fill="url(#skinFoot)" stroke="#3A2F2A" stroke-width="3.5" stroke-linejoin="round" />
+
+  <!-- Realistic Hallux Toenail (compact natural size) -->
+  <path d="M 1234 513 C 1244 510, 1254 512, 1256 518 C 1251 523, 1240 524, 1234 519 Z" fill="#FCE9DA" stroke="#B6835D" stroke-width="2" />
+  <!-- Subtle Neighboring Toe Contour behind Great Toe -->
+  <path d="M 1206 534 C 1222 528, 1236 522, 1246 520" fill="none" stroke="#9C6A48" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+  <!-- First MTP Joint / Ball of Foot Contour -->
+  <path d="M 1142 560 Q 1164 568, 1184 556" fill="none" stroke="#C5885D" stroke-width="2.2" stroke-linecap="round" opacity="0.6" />
+
+  <!-- Achilles Tendon Shading & Medial Malleolus (1016, 376) -->
+  <path d="M 970 250 C 978 300, 984 334, 976 382" fill="none" stroke="#C88B60" stroke-width="4.5" stroke-linecap="round" opacity="0.6" />
+  <circle cx="1016" cy="376" r="22" fill="url(#malleolus)" />
+  <path d="M 1002 382 Q 1018 394, 1034 378" fill="none" stroke="#C88B60" stroke-width="2.4" stroke-linecap="round" opacity="0.7" />
+
+  <!-- Medial Longitudinal Arch Shading -->
+  <path d="M 1000 456 C 1034 466, 1068 492, 1112 536" fill="none" stroke="#C88B60" stroke-width="2.8" stroke-linecap="round" opacity="0.55" />
+
+  <!-- Plantar Fascia Windlass Tension Band (982,466 -> 1154,566 -> 1214,542) -->
+  <path d="M 982 466 Q 1068 504, 1154 566 L 1214 542" fill="none" stroke="#D97706" stroke-width="7.5" stroke-linecap="round" stroke-dasharray="13 7" />
+  <circle cx="982" cy="466" r="7.5" fill="#D97706" />
+  <circle cx="1154" cy="566" r="7.5" fill="#D97706" />
+
+  <!-- Heel Lift Vertical Arrow -->
+  <line x1="904" y1="576" x2="904" y2="454" stroke="#1F5E4B" stroke-width="5.5" marker-end="url(#arrowGreen)" />
+  <rect x="698" y="476" width="188" height="72" rx="14" fill="#1F5E4B" />
+  <text x="792" y="508" text-anchor="middle" class="font" style="font-size:18.5px;font-weight:800;fill:#FFFFFF;">腳跟確實抬高離地</text>
+  <text x="792" y="535" text-anchor="middle" class="font" style="font-size:16px;font-weight:600;fill:#E6F0EC;">（前腳掌支撐 Pivot）</text>
+
+  <!-- Tension Label (Positioned cleanly to the left/upper-left of instep with dashed pointer) -->
+  <rect x="698" y="346" width="236" height="44" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2" />
+  <text x="816" y="375" text-anchor="middle" class="font" style="font-size:18px;font-weight:800;fill:#B45309;">橘虛線＝足底筋膜受力</text>
+  <line x1="934" y1="368" x2="1044" y2="496" stroke="#D97706" stroke-width="2.5" stroke-dasharray="5 4" />
+
+  <!-- Toes Dorsiflexion Callout (Positioned cleanly on upper right) -->
+  <rect x="1148" y="254" width="336" height="88" rx="16" fill="#FFFFFF" stroke="#D97706" stroke-width="3" />
+  <text x="1316" y="290" text-anchor="middle" class="font" style="font-size:19.5px;font-weight:800;fill:#B45309;">腳趾墊毛巾向上背屈（約 30–35°）</text>
+  <text x="1316" y="322" text-anchor="middle" class="font" style="font-size:17.5px;font-weight:600;fill:#2C3A35;">啟動「絞盤機制」帶動筋膜重塑</text>
+  <line x1="1256" y1="342" x2="1234" y2="496" stroke="#D97706" stroke-width="3" stroke-dasharray="6 4" marker-end="url(#arrowAmber)" />
+
+  <!-- Towel Label strictly below floor line -->
+  <rect x="1086" y="602" width="318" height="44" rx="12" fill="#E6F0EC" stroke="#1F5E4B" stroke-width="2.5" />
+  <text x="1245" y="631" text-anchor="middle" class="font" style="font-size:19.5px;font-weight:800;fill:#1F5E4B;">✓ 小毛巾捲只墊五根腳趾下方</text>
+
+  <!-- Bottom Warning Box -->
+  <rect x="666" y="688" width="854" height="132" rx="18" fill="#FEE2E2" stroke="#C81E1E" stroke-width="2.5" />
+  <text x="1093" y="728" text-anchor="middle" class="font" style="font-size:21px;font-weight:800;fill:#C81E1E;">✕ 常見錯誤：把毛巾墊在「腳跟」或「足弓正下方」＝ 無法啟動絞盤機制！</text>
+  <text x="1093" y="764" text-anchor="middle" class="font" style="font-size:17.5px;font-weight:600;fill:#2C3A35;">實證備註：Rathleff 2015 試驗兩組皆併用鞋墊；Riel 2019 提醒單靠運動多數人仍須搭配伸展與選鞋。</text>
+  <text x="1093" y="798" text-anchor="middle" class="font" style="font-size:17px;font-weight:500;fill:#4B5E57;">待不痛後可背上裝書背包漸進負重；若有足跟骨刺疑慮或疼痛惡化請先由物理治療師指導</text>
+</svg>
