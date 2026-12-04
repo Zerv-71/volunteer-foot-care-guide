@@ -130,8 +130,20 @@ export const GUIDE_FIGURES: Record<string, FigureAsset> = {
   fig05: {
     id: 'fig-05',
     title: '圖 5｜脛前肌伸展與滾筒放鬆（緩解腳踝卡卡、小腿前側緊繃）',
-    src: assetPath('images/diagrams/05-foam-roller-foot-ball.svg'),
-    alt: '左格示範坐姿 4 字翹腳將腳背及腳趾往後扳伸展脛前肌；右格示範四足跪撐將小腿微內轉壓於滾筒上，避開硬脛骨從膝蓋下緣滾動至腳背前緣',
+    src: assetPath('images/illustrations/05-tibialis-anterior-stretch-roller.jpg'),
+    alt: '左格示範坐姿 4 字翹腳將腳背及腳趾往外下／往後扳伸展脛前肌；右格示範四足跪撐將小腿微內轉壓於滾筒上，避開硬脛骨從膝蓋下緣滾動至腳背前緣',
+    captions: [
+      {
+        label: '動作 1｜坐姿 4 字脛前肌伸展（左側）',
+        text: '坐椅採 4 字翹腳，一手輕穩小腿，另一手握住腳背與腳趾「往後扳（蹠屈）」至小腿前側微緊。每次停留 15 秒、10 次／組（兩側交替）、每日 2–3 組，量力而為勿硬扳。',
+        tone: 'good',
+      },
+      {
+        label: '動作 2｜四足跪撐脛前肌滾筒（右側）',
+        text: '雙手平撐瑜珈墊分擔體重，將壓於滾筒上的小腿「微微內轉」讓外側脛前肌貼壓滾筒（避開正前方無肌肉保護的硬脛骨！），從膝蓋下緣一路滾動至腳背前緣，每側 15 下／次、每日 2–3 組。',
+        tone: 'good',
+      },
+    ],
   },
   fig06: {
     id: 'fig-06',
