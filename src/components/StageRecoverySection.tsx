@@ -1,10 +1,11 @@
-import { ExternalLink, HeartPulse, PlayCircle } from 'lucide-react';
-import { GUIDE_FIGURES, RATHLEFF_VIDEO, TIBIALIS_VIDEO } from '../data/guide-content';
+import { HeartPulse } from 'lucide-react';
+import { ANKLE_PAIN_VIDEO, GUIDE_FIGURES, RATHLEFF_VIDEO, TIBIALIS_VIDEO } from '../data/guide-content';
 import { FigureCard } from './FigureCard';
 import { RecoveryTimerWidget } from './RecoveryTimerWidget';
+import { VideoEmbedCard } from './VideoEmbedCard';
 
 /**
- * 階段三：回家後緩解疼痛完整流程與足底筋膜炎實證進階照護（含圖 6 下方影片嵌入）
+ * 階段三：回家後緩解疼痛完整流程與足底筋膜炎實證進階照護（含圖 5 雙影片與圖 6 下方影片嵌入）
  */
 export function StageRecoverySection() {
   return (
@@ -28,45 +29,13 @@ export function StageRecoverySection() {
       <FigureCard figure={GUIDE_FIGURES.fig04} />
       <FigureCard figure={GUIDE_FIGURES.fig05} />
 
-      {/* 緊接於圖 5 正下方之脛前肌示範影片嵌入區塊 */}
-      <div id="video-fig-05" className="video-embed-card" aria-labelledby="tibialis-video-heading">
-        <div className="video-embed-header">
-          <h4 id="tibialis-video-heading" className="video-embed-title">
-            <PlayCircle size={20} style={{ verticalAlign: 'text-bottom' }} aria-hidden="true" />{' '}
-            {TIBIALIS_VIDEO.title}
-          </h4>
-        </div>
-
-        <p style={{ margin: '0 0 0.75rem', color: 'var(--text-secondary)' }}>
-          {TIBIALIS_VIDEO.description}
-        </p>
-
-        <div className="video-frame-wrapper">
-          <iframe
-            src={TIBIALIS_VIDEO.embedUrl}
-            title={TIBIALIS_VIDEO.title}
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerPolicy="strict-origin-when-cross-origin"
-            allowFullScreen
-          />
-        </div>
-
-        <div className="video-actions">
-          <small style={{ color: 'var(--text-secondary)' }}>
-            若手機（例如 LINE 內建瀏覽器）無法直接播放內嵌影片，請點右側按鈕開啟 YouTube 觀看：
-          </small>
-          <a
-            href={TIBIALIS_VIDEO.watchUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-secondary"
-          >
-            <span>前往 YouTube 觀看脛前肌示範</span>
-            <ExternalLink size={16} aria-hidden="true" />
-          </a>
-        </div>
-      </div>
+      {/* 緊接於圖 5 正下方之示範影片嵌入區塊（脛前肌伸展滾筒 ＋ 腳踝疼痛自救法） */}
+      <VideoEmbedCard id="video-fig-05" headingId="tibialis-video-heading" video={TIBIALIS_VIDEO} />
+      <VideoEmbedCard
+        id="video-fig-05-ankle"
+        headingId="ankle-pain-video-heading"
+        video={ANKLE_PAIN_VIDEO}
+      />
 
       <FigureCard figure={GUIDE_FIGURES.fig08} />
 
@@ -122,44 +91,7 @@ export function StageRecoverySection() {
       <FigureCard figure={GUIDE_FIGURES.fig06} />
 
       {/* 緊接於圖 6 正下方之嵌入影片區塊 */}
-      <div className="video-embed-card" aria-labelledby="rathleff-video-heading">
-        <div className="video-embed-header">
-          <h4 id="rathleff-video-heading" className="video-embed-title">
-            <PlayCircle size={20} style={{ verticalAlign: 'text-bottom' }} aria-hidden="true" />{' '}
-            {RATHLEFF_VIDEO.title}
-          </h4>
-        </div>
-
-        <p style={{ margin: '0 0 0.75rem', color: 'var(--text-secondary)' }}>
-          {RATHLEFF_VIDEO.description}
-        </p>
-
-        <div className="video-frame-wrapper">
-          <iframe
-            src={RATHLEFF_VIDEO.embedUrl}
-            title={RATHLEFF_VIDEO.title}
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerPolicy="strict-origin-when-cross-origin"
-            allowFullScreen
-          />
-        </div>
-
-        <div className="video-actions">
-          <small style={{ color: 'var(--text-secondary)' }}>
-            若手機（例如 LINE 內建瀏覽器）無法直接播放內嵌影片，請點右側按鈕開啟 YouTube 觀看：
-          </small>
-          <a
-            href={RATHLEFF_VIDEO.watchUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-secondary"
-          >
-            <span>前往 YouTube 觀看示範影片</span>
-            <ExternalLink size={16} aria-hidden="true" />
-          </a>
-        </div>
-      </div>
+      <VideoEmbedCard id="video-fig-06" headingId="rathleff-video-heading" video={RATHLEFF_VIDEO} />
 
       <FigureCard figure={GUIDE_FIGURES.fig10} />
     </section>

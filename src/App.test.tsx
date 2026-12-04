@@ -20,21 +20,32 @@ describe('App', () => {
     await user.click(screen.getByRole('button', { name: '特大' }));
     expect(document.documentElement.dataset.fontScale).toBe('xlarge');
 
-    // 明確驗證圖 5 下方嵌入之脛前肌 YouTube iframe 與備用外連
+    // 明確驗證圖 5 下方依序嵌入脛前肌與腳踝疼痛自救法兩支 YouTube 影片
     const tibialisIframe = screen.getByTitle('脛前肌伸展及滾筒放鬆示範影片（腳踝卡卡、小腿前側緊繃）');
     expect(tibialisIframe).toHaveAttribute('src', 'https://www.youtube-nocookie.com/embed/kbzScqGDmgk');
 
     const tibialisFallbackLink = screen.getByRole('link', { name: /前往 YouTube 觀看脛前肌示範/ });
     expect(tibialisFallbackLink).toHaveAttribute('href', 'https://www.youtube.com/watch?v=kbzScqGDmgk');
 
+    const anklePainIframe = screen.getByTitle('怎麼沒有早點知道的腳踝疼痛自救法！（三個字SunGuts）');
+    expect(anklePainIframe).toHaveAttribute('src', 'https://www.youtube-nocookie.com/embed/2_g-GatLZ4w');
+
+    const anklePainFallbackLink = screen.getByRole('link', { name: /前往 YouTube 觀看腳踝自救法/ });
+    expect(anklePainFallbackLink).toHaveAttribute('href', 'https://www.youtube.com/watch?v=2_g-GatLZ4w');
+
     const fig05 = container.querySelector('#fig-05');
     const videoFig05 = container.querySelector('#video-fig-05');
+    const videoFig05Ankle = container.querySelector('#video-fig-05-ankle');
     const fig08 = container.querySelector('#fig-08');
     expect(fig05).not.toBeNull();
     expect(videoFig05).not.toBeNull();
+    expect(videoFig05Ankle).not.toBeNull();
     expect(fig08).not.toBeNull();
     expect(fig05!.compareDocumentPosition(videoFig05!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
-    expect(videoFig05!.compareDocumentPosition(fig08!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(
+      videoFig05!.compareDocumentPosition(videoFig05Ankle!) & Node.DOCUMENT_POSITION_FOLLOWING,
+    ).toBeTruthy();
+    expect(videoFig05Ankle!.compareDocumentPosition(fig08!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
 
     // 明確驗證圖 6 下方嵌入之 YouTube iframe 與備用外連
     const videoIframe = screen.getByTitle('Rathleff 墊毛巾慢速單腳提踵動作示範影片');

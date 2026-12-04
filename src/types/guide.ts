@@ -20,6 +20,14 @@ export interface FigureAsset {
   captions?: FigureCaptionPart[];
 }
 
+export interface VideoResource {
+  embedUrl: string;
+  watchUrl: string;
+  title: string;
+  description: string;
+  buttonLabel: string;
+}
+
 export interface RecoveryTimerStep {
   id: string;
   title: string;

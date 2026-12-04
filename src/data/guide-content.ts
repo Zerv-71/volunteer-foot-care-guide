@@ -4,6 +4,7 @@ import type {
   FigureAsset,
   RecoveryTimerStep,
   RedFlagQuestion,
+  VideoResource,
 } from '../types/guide';
 
 function assetPath(relativePath: string): string {
@@ -12,20 +13,31 @@ function assetPath(relativePath: string): string {
   return `${normalizedBase}${relativePath}`;
 }
 
-export const TIBIALIS_VIDEO = {
+export const TIBIALIS_VIDEO: VideoResource = {
   embedUrl: 'https://www.youtube-nocookie.com/embed/kbzScqGDmgk',
   watchUrl: 'https://www.youtube.com/watch?v=kbzScqGDmgk',
   title: '脛前肌伸展及滾筒放鬆示範影片（腳踝卡卡、小腿前側緊繃）',
   description:
     '搭配圖 5 觀看實作示範：坐姿 4 字往後扳腳背伸展（15 秒 × 10 次）＋ 四足跪撐「小腿微內轉」滾筒放鬆（避開硬脛骨，膝下至腳背滾 15 下）。',
+  buttonLabel: '前往 YouTube 觀看脛前肌示範',
 };
 
-export const RATHLEFF_VIDEO = {
+export const ANKLE_PAIN_VIDEO: VideoResource = {
+  embedUrl: 'https://www.youtube-nocookie.com/embed/2_g-GatLZ4w',
+  watchUrl: 'https://www.youtube.com/watch?v=2_g-GatLZ4w',
+  title: '怎麼沒有早點知道的腳踝疼痛自救法！（三個字SunGuts）',
+  description:
+    '延伸搭配圖 5 觀看：由物理治療師三個字 SunGuts 解析腳踝疼痛成因與居家自救舒緩方式，協助長走後腳踝不適的義工安全放鬆。',
+  buttonLabel: '前往 YouTube 觀看腳踝自救法',
+};
+
+export const RATHLEFF_VIDEO: VideoResource = {
   embedUrl: 'https://www.youtube-nocookie.com/embed/GHgEgPGiExU',
   watchUrl: 'https://www.youtube.com/watch?v=GHgEgPGiExU',
   title: 'Rathleff 墊毛巾慢速單腳提踵動作示範影片',
   description:
     '搭配圖 6 觀看實作示範：注意毛巾捲只墊在五根腳趾下方，保持「上舉 3 秒 → 頂端停 2 秒 → 放下 3 秒」的穩慢節奏。',
+  buttonLabel: '前往 YouTube 觀看示範影片',
 };
 
 export const PREWALK_CHECKLIST_ITEMS: ChecklistItem[] = [
