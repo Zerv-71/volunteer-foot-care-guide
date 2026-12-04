@@ -20,6 +20,22 @@ describe('App', () => {
     await user.click(screen.getByRole('button', { name: '特大' }));
     expect(document.documentElement.dataset.fontScale).toBe('xlarge');
 
+    // 明確驗證圖 5 下方嵌入之脛前肌 YouTube iframe 與備用外連
+    const tibialisIframe = screen.getByTitle('脛前肌伸展及滾筒放鬆示範影片（腳踝卡卡、小腿前側緊繃）');
+    expect(tibialisIframe).toHaveAttribute('src', 'https://www.youtube-nocookie.com/embed/kbzScqGDmgk');
+
+    const tibialisFallbackLink = screen.getByRole('link', { name: /前往 YouTube 觀看脛前肌示範/ });
+    expect(tibialisFallbackLink).toHaveAttribute('href', 'https://www.youtube.com/watch?v=kbzScqGDmgk');
+
+    const fig05 = container.querySelector('#fig-05');
+    const videoFig05 = container.querySelector('#video-fig-05');
+    const fig08 = container.querySelector('#fig-08');
+    expect(fig05).not.toBeNull();
+    expect(videoFig05).not.toBeNull();
+    expect(fig08).not.toBeNull();
+    expect(fig05!.compareDocumentPosition(videoFig05!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    expect(videoFig05!.compareDocumentPosition(fig08!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+
     // 明確驗證圖 6 下方嵌入之 YouTube iframe 與備用外連
     const videoIframe = screen.getByTitle('Rathleff 墊毛巾慢速單腳提踵動作示範影片');
     expect(videoIframe).toHaveAttribute('src', 'https://www.youtube-nocookie.com/embed/GHgEgPGiExU');
@@ -29,12 +45,12 @@ describe('App', () => {
 
     // 確認影片區塊緊接在圖 6（#fig-06）之後、圖 10（#fig-10）之前
     const fig06 = container.querySelector('#fig-06');
-    const videoCard = container.querySelector('.video-embed-card');
+    const videoCard = fig06?.nextElementSibling;
     const fig10 = container.querySelector('#fig-10');
     expect(fig06).not.toBeNull();
     expect(videoCard).not.toBeNull();
+    expect(videoCard).toHaveClass('video-embed-card');
     expect(fig10).not.toBeNull();
-    expect(fig06!.compareDocumentPosition(videoCard!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
     expect(videoCard!.compareDocumentPosition(fig10!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
   });
 });

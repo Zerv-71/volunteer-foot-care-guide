@@ -12,6 +12,14 @@ function assetPath(relativePath: string): string {
   return `${normalizedBase}${relativePath}`;
 }
 
+export const TIBIALIS_VIDEO = {
+  embedUrl: 'https://www.youtube-nocookie.com/embed/kbzScqGDmgk',
+  watchUrl: 'https://www.youtube.com/watch?v=kbzScqGDmgk',
+  title: '脛前肌伸展及滾筒放鬆示範影片（腳踝卡卡、小腿前側緊繃）',
+  description:
+    '搭配圖 5 觀看實作示範：坐姿 4 字往後扳腳背伸展（15 秒 × 10 次）＋ 四足跪撐「小腿微內轉」滾筒放鬆（避開硬脛骨，膝下至腳背滾 15 下）。',
+};
+
 export const RATHLEFF_VIDEO = {
   embedUrl: 'https://www.youtube-nocookie.com/embed/GHgEgPGiExU',
   watchUrl: 'https://www.youtube.com/watch?v=GHgEgPGiExU',
@@ -121,9 +129,9 @@ export const GUIDE_FIGURES: Record<string, FigureAsset> = {
   },
   fig05: {
     id: 'fig-05',
-    title: '圖 5｜滾筒三角度放鬆與坐姿足底滾壓',
+    title: '圖 5｜脛前肌伸展與滾筒放鬆（緩解腳踝卡卡、小腿前側緊繃）',
     src: assetPath('images/diagrams/05-foam-roller-foot-ball.svg'),
-    alt: '左格坐於瑜珈墊臀部貼地將滾筒置於小腿肚中段遠離膕窩；右格坐於椅子上以赤腳足弓中段來回滾壓冷凍水瓶或軟網球',
+    alt: '左格示範坐姿 4 字翹腳將腳背及腳趾往後扳伸展脛前肌；右格示範四足跪撐將小腿微內轉壓於滾筒上，避開硬脛骨從膝蓋下緣滾動至腳背前緣',
   },
   fig06: {
     id: 'fig-06',
